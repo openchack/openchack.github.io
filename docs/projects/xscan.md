@@ -6,6 +6,12 @@ weight: 1
 
 # xscan
 
+[![CI](https://github.com/openchack/xscan/actions/workflows/ci.yml/badge.svg)](https://github.com/openchack/xscan/actions/workflows/ci.yml)
+[![Release](https://github.com/openchack/xscan/actions/workflows/release.yml/badge.svg)](https://github.com/openchack/xscan/releases/latest)
+[![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/openchack/xscan/badges/coverage.json)](https://github.com/openchack/xscan/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/openchack/xscan/badge)](https://scorecard.dev/viewer/?uri=github.com/openchack/xscan)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/openchack/xscan/blob/main/LICENSE)
+
 **Security scanner for Crossplane.** xscan checks Crossplane managed resources (AWS, Azure, GCP), provider credentials, Helm releases, Vault mounts and everyday Kubernetes objects against built-in security rules.
 
 It runs in three places:
