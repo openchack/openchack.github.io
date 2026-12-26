@@ -1,7 +1,10 @@
 baseURL = "https://openchack.com/"
 locale = "en-US"
 title = "openchack"
-theme = "github.com/alex-shpak/hugo-book"
+# Shared look and SEO layer for openchack docs sites (top bar, light/dark
+# toggle, JSON-LD, llms.txt, Markdown copies), on top of hugo-book:
+# https://github.com/openchack/hugo-docs-theme
+theme = "github.com/openchack/hugo-docs-theme"
 
 # robots.txt comes from layouts/robots.txt: allow every crawler, point at
 # the sitemap.
@@ -12,7 +15,7 @@ disableKinds = ["taxonomy", "term"]
 
 [module]
   [[module.imports]]
-    path = "github.com/alex-shpak/hugo-book"
+    path = "github.com/openchack/hugo-docs-theme"
 
   # The pages are written in ../docs/ (Markdown with front matter) and
   # mounted as Hugo's content, so there's no generated content/ to keep in
@@ -28,8 +31,7 @@ disableKinds = ["taxonomy", "term"]
   # The whole site is the book's nav tree, not a "docs" section.
   BookSection = "*"
   # "light" is the default; the sun/moon toggle in the top bar
-  # (layouts/_partials/top-nav.html) switches to the dark theme in
-  # assets/_custom.scss and remembers the choice.
+  # switches to the dark theme and remembers the choice.
   BookTheme = "light"
   BookToC = true
   BookSearch = false
@@ -39,10 +41,16 @@ disableKinds = ["taxonomy", "term"]
   # folder the theme's own .Path is relative to, so build it from the
   # page's path within content/ (which mirrors docs/).
   BookEditLink = '{{ .Site.Params.BookRepo }}/edit/main/docs/{{ .Page.File.Path }}'
-  # Organization profile URLs, for the JSON-LD (layouts/_partials/seo/jsonld.html).
-  SameAs = ["https://github.com/openchack"]
 
-# Top tab bar (layouts/baseof.html, layouts/_partials/top-nav.html),
+  # Site settings for the shared theme (github.com/openchack/hugo-docs-theme).
+  [params.DocsTheme]
+    # No logo yet: the top bar shows the site title as a wordmark.
+    # "View page source" links to the page's Markdown under docs/.
+    sourceDir = "docs"
+    # The JSON-LD describes an Organization; its profiles elsewhere.
+    sameAs = ["https://github.com/openchack"]
+
+# Top tab bar (from the theme),
 # rendered above the theme's own sidebar+content+ToC layout.
 [[menu.main]]
   name = "Overview"
@@ -57,21 +65,7 @@ disableKinds = ["taxonomy", "term"]
   url = "https://github.com/openchack"
   weight = 3
 
-# Publishes a raw-Markdown copy of every page alongside its HTML, which
-# llms.txt links to.
-[outputFormats.MARKDOWN]
-  mediaType = "text/markdown"
-  isPlainText = true
-  isHTML = false
-
-# llms.txt (https://llmstxt.org): an index of the site for AI assistants,
-# built from the page tree (layouts/home.llms.txt), so it can't drift.
-[outputFormats.LLMS]
-  mediaType = "text/plain"
-  baseName = "llms"
-  isPlainText = true
-  notAlternative = true
-
+# The MARKDOWN and LLMS output formats come from the theme.
 [outputs]
   home = ["HTML", "MARKDOWN", "LLMS"]
   page = ["HTML", "MARKDOWN"]
