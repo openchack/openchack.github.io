@@ -14,7 +14,15 @@
   <rect x="20" y="20" width="250" height="330" rx="14" style="fill:var(--gray-100)"/>
   <text x="40" y="52" font-size="18" font-weight="700" fill="currentColor">Receiver</text>
   <text x="40" y="96" font-size="12" style="fill:var(--gray-500)">1</text>
-  <text x="56" y="96" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share receive</text>
+  <g data-copy="cred-share receive" tabindex="0" role="button" aria-label="Copy cred-share receive" style="cursor:pointer">
+    <rect x="52" y="81" width="170" height="21" rx="4" fill="transparent"/>
+    <text x="56" y="96" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share receive</text>
+    <g data-copy-icon="" transform="translate(204 85)" fill="none" stroke="currentColor" stroke-width="1.2" style="stroke:var(--gray-500)">
+      <rect x="3" y="0" width="8" height="10" rx="1.5"/>
+      <rect x="0" y="3" width="8" height="10" rx="1.5" style="fill:var(--gray-100)"/>
+    </g>
+    <text data-copy-done="" x="204" y="96" font-size="11" style="fill:var(--gray-500)" opacity="0">Copied</text>
+  </g>
   <text x="56" y="118" font-size="12" style="fill:var(--gray-500)">prints a public key</text>
   <text x="40" y="236" font-size="12" style="fill:var(--gray-500)">3</text>
   <text x="56" y="236" font-size="13" fill="currentColor">Paste the message</text>
@@ -31,7 +39,15 @@
   <rect x="490" y="20" width="250" height="330" rx="14" style="fill:var(--gray-100)"/>
   <text x="510" y="52" font-size="18" font-weight="700" fill="currentColor">Sender</text>
   <text x="510" y="160" font-size="12" style="fill:var(--gray-500)">2</text>
-  <text x="526" y="160" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share send</text>
+  <g data-copy="cred-share send" tabindex="0" role="button" aria-label="Copy cred-share send" style="cursor:pointer">
+    <rect x="522" y="145" width="147" height="21" rx="4" fill="transparent"/>
+    <text x="526" y="160" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share send</text>
+    <g data-copy-icon="" transform="translate(651 149)" fill="none" stroke="currentColor" stroke-width="1.2" style="stroke:var(--gray-500)">
+      <rect x="3" y="0" width="8" height="10" rx="1.5"/>
+      <rect x="0" y="3" width="8" height="10" rx="1.5" style="fill:var(--gray-100)"/>
+    </g>
+    <text data-copy-done="" x="651" y="160" font-size="11" style="fill:var(--gray-500)" opacity="0">Copied</text>
+  </g>
   <text x="526" y="182" font-size="12" style="fill:var(--gray-500)">paste the key, type the secret</text>
   <text x="526" y="200" font-size="12" style="fill:var(--gray-500)">prints an encrypted message</text>
 

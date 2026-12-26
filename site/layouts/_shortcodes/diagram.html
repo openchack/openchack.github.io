@@ -3,6 +3,10 @@
   follows light and dark. The inner text is the plain-text version, kept for the Markdown
   copy of the page; the HTML shows the drawing and its aria-label instead.
 
+  Any element in the SVG with data-copy="text" copies that text when clicked, or on Enter
+  or Space. Inside it, an element with data-copy-done shows for a moment afterwards, in
+  place of the one with data-copy-icon.
+
   {{< diagram src="diagrams/cred-share-exchange.svg" caption="…" >}}
   ```text
   …
@@ -19,3 +23,27 @@
 {{ $svg.Content | safeHTML }}
 <figcaption style="font-size:.875em;color:var(--gray-500);margin-top:.5rem">{{ $caption | markdownify }}</figcaption>
 </figure>
+{{- if and (strings.Contains $svg.Content "data-copy=") (not (.Page.Store.Get "diagramCopy")) }}
+{{- .Page.Store.Set "diagramCopy" true }}
+<style>.diagram [data-copy]:focus{outline:none}.diagram [data-copy]:focus-visible>rect:first-child{stroke:currentColor;stroke-width:1.5}.diagram [data-copy]:hover [data-copy-icon]{stroke:var(--body-font-color)!important}</style>
+<script>
+(function () {
+  function copy(el) {
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(el.dataset.copy).then(function () {
+      var icon = el.querySelector("[data-copy-icon]"), done = el.querySelector("[data-copy-done]");
+      if (!icon || !done) return;
+      icon.setAttribute("opacity", "0"); done.setAttribute("opacity", "1");
+      clearTimeout(el._t);
+      el._t = setTimeout(function () { icon.removeAttribute("opacity"); done.setAttribute("opacity", "0"); }, 1500);
+    });
+  }
+  document.querySelectorAll(".diagram [data-copy]").forEach(function (el) {
+    el.addEventListener("click", function () { copy(el); });
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); copy(el); }
+    });
+  });
+})();
+</script>
+{{- end }}
