@@ -26,11 +26,25 @@ paste the message
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
 - **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
 
+## Install
+
+With [Homebrew](https://brew.sh) on macOS or Linux:
+
+```sh
+brew install openchack/cred-share/cred-share
+```
+
+Already on 1.x? Run `brew upgrade cred-share`. Version 2 can't read 1.x keys or messages, so both of you need it.
+
+With Go:
+
 ```sh
 go install github.com/openchack/cred-share/v2@latest
 ```
 
-- Source, releases and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share)
+Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest).
+
+Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share).
 
 ## Good to know
 
