@@ -1,0 +1,22 @@
+{{/*
+  Site-level override of the theme's (empty) toc-after injection point.
+  Adds "Report a problem" (prefilled GitHub issue) and "View page source"
+  (the page's Markdown in docs/) below the right-hand ToC.
+*/}}
+{{ $repo := .Site.Params.BookRepo }}
+<div class="toc-links">
+  {{ $title := printf "Site problem: %s" (partial "docs/title" .) }}
+  {{ $body := printf "Page: %s\n\n<!-- What's wrong, and what did you expect instead? -->" .Permalink }}
+  {{ $issueURL := printf "%s/issues/new?title=%s&body=%s" $repo (urlquery $title) (urlquery $body) }}
+  <a href="{{ $issueURL }}" target="_blank" rel="noopener">
+    <img src="{{ partial "docs/icon" "edit" }}" class="book-icon" alt="" />
+    Report a problem
+  </a>
+
+  {{ with .File }}
+    <a href="{{ printf "%s/blob/main/docs/%s" $repo .Path }}" target="_blank" rel="noopener">
+      <img src="{{ partial "docs/icon" "markdown" }}" class="book-icon" alt="" />
+      View page source
+    </a>
+  {{ end }}
+</div>

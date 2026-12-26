@@ -27,7 +27,10 @@ disableKinds = ["taxonomy", "term"]
   HomeTitle = "openchack: a chack (sack) of open-source tools"
   # The whole site is the book's nav tree, not a "docs" section.
   BookSection = "*"
-  BookTheme = "auto"
+  # "light" is the default; the sun/moon toggle in the top bar
+  # (layouts/_partials/top-nav.html) switches to the dark theme in
+  # assets/_custom.scss and remembers the choice.
+  BookTheme = "light"
   BookToC = true
   BookSearch = false
   BookComments = false
@@ -38,6 +41,21 @@ disableKinds = ["taxonomy", "term"]
   BookEditLink = '{{ .Site.Params.BookRepo }}/edit/main/docs/{{ .Page.File.Path }}'
   # Organization profile URLs, for the JSON-LD (layouts/_partials/seo/jsonld.html).
   SameAs = ["https://github.com/openchack"]
+
+# Top tab bar (layouts/baseof.html, layouts/_partials/top-nav.html),
+# rendered above the theme's own sidebar+content+ToC layout.
+[[menu.main]]
+  name = "Overview"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 2
+[[menu.main]]
+  name = "GitHub"
+  url = "https://github.com/openchack"
+  weight = 3
 
 # Publishes a raw-Markdown copy of every page alongside its HTML, which
 # llms.txt links to.
