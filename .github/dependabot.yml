@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # The pinned action SHAs in .github/workflows/ (version in a comment).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # The Hugo Book theme (site/go.mod).
+  - package-ecosystem: gomod
+    directory: /site
+    schedule:
+      interval: weekly

@@ -1,0 +1,16 @@
+{{- define "llmsLink" -}}
+{{- $url := .Permalink -}}
+{{- with .OutputFormats.Get "markdown" }}{{ $url = .Permalink }}{{ end -}}
+- [{{ partial "docs/title" . }}]({{ $url }}){{ with .Description }}: {{ . }}{{ end }}
+{{ end -}}
+# {{ .Site.Title }}
+
+> {{ .Description }}
+
+Every page below links to its Markdown source. Source code: {{ .Site.Params.BookRepo }}
+{{ range .Pages.ByWeight }}
+## {{ partial "docs/title" . }}
+
+{{ template "llmsLink" . }}
+{{- range .Pages.ByWeight }}{{ template "llmsLink" . }}{{ end }}
+{{ end -}}

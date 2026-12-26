@@ -1,0 +1,60 @@
+baseURL = "https://openchack.com/"
+locale = "en-US"
+title = "openchack"
+theme = "github.com/alex-shpak/hugo-book"
+
+# robots.txt comes from layouts/robots.txt: allow every crawler, point at
+# the sitemap.
+enableRobotsTXT = true
+# Nothing uses tags or categories; without this Hugo still builds empty
+# /tags/ and /categories/ pages and lists them in the sitemap.
+disableKinds = ["taxonomy", "term"]
+
+[module]
+  [[module.imports]]
+    path = "github.com/alex-shpak/hugo-book"
+
+  # The pages are written in ../docs/ (Markdown with front matter) and
+  # mounted as Hugo's content, so there's no generated content/ to keep in
+  # sync. Only content's default mount is replaced; static/ and layouts/
+  # keep theirs.
+  [[module.mounts]]
+    source = "../docs"
+    target = "content"
+
+[params]
+  # The home page's <title>; see layouts/_partials/docs/html-head-title.html.
+  HomeTitle = "openchack: a chack (sack) of open-source tools"
+  # The whole site is the book's nav tree, not a "docs" section.
+  BookSection = "*"
+  BookTheme = "auto"
+  BookToC = true
+  BookSearch = false
+  BookComments = false
+  BookRepo = "https://github.com/openchack/openchack.github.io"
+  # "Edit this page" link. The pages live in ../docs/, outside the site
+  # folder the theme's own .Path is relative to, so build it from the
+  # page's path within content/ (which mirrors docs/).
+  BookEditLink = '{{ .Site.Params.BookRepo }}/edit/main/docs/{{ .Page.File.Path }}'
+  # Organization profile URLs, for the JSON-LD (layouts/_partials/seo/jsonld.html).
+  SameAs = ["https://github.com/openchack"]
+
+# Publishes a raw-Markdown copy of every page alongside its HTML, which
+# llms.txt links to.
+[outputFormats.MARKDOWN]
+  mediaType = "text/markdown"
+  isPlainText = true
+  isHTML = false
+
+# llms.txt (https://llmstxt.org): an index of the site for AI assistants,
+# built from the page tree (layouts/home.llms.txt), so it can't drift.
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "MARKDOWN", "LLMS"]
+  page = ["HTML", "MARKDOWN"]
+  section = ["HTML", "MARKDOWN"]
