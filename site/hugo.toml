@@ -19,11 +19,30 @@ disableKinds = ["taxonomy", "term"]
 
   # The pages are written in ../docs/ (Markdown with front matter) and
   # mounted as Hugo's content, so there's no generated content/ to keep in
-  # sync. Only content's default mount is replaced; static/ and layouts/
-  # keep theirs.
+  # sync.
   [[module.mounts]]
     source = "../docs"
     target = "content"
+  # The brand files (../brand/, the one copy of each) are served at /brand/
+  # for download, mounted into assets/ so the top bar can inline the mark,
+  # and used as the favicon. Declaring a static mount drops Hugo's default
+  # one, so site/static (CNAME) is re-added.
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "../brand"
+    target = "static/brand"
+    excludeFiles = "README.md"
+  [[module.mounts]]
+    source = "../brand"
+    target = "assets/brand"
+  [[module.mounts]]
+    source = "../brand/openchack-favicon.svg"
+    target = "static/favicon.svg"
+  [[module.mounts]]
+    source = "../brand/openchack-favicon.png"
+    target = "static/favicon.png"
 
 [params]
   # The home page's <title>; see layouts/_partials/docs/html-head-title.html.
@@ -33,6 +52,8 @@ disableKinds = ["taxonomy", "term"]
   # "light" is the default; the sun/moon toggle in the top bar
   # switches to the dark theme and remembers the choice.
   BookTheme = "light"
+  # The sack (../brand/openchack-favicon.svg; the PNG is a 64px render).
+  BookFavicon = "favicon.svg"
   BookToC = true
   BookSearch = false
   BookComments = false
@@ -44,11 +65,23 @@ disableKinds = ["taxonomy", "term"]
 
   # Site settings for the shared theme (github.com/openchack/hugo-docs-theme).
   [params.DocsTheme]
-    # No logo yet: the top bar shows the site title as a wordmark.
+    # Top bar: the sack mark, then the name in two colours so it reads
+    # "open" + "chack" (Malayalam for sack), not "open-c-hack".
+    logo = "brand/openchack-mark.svg"
+    wordmark = ["open", "chack"]
+
     # "View page source" links to the page's Markdown under docs/.
     sourceDir = "docs"
     # The JSON-LD describes an Organization; its profiles elsewhere.
     sameAs = ["https://github.com/openchack"]
+
+  # openchack's accent is Jute, from the sack: Jute-deep on light and
+  # Jute-light on dark (5.8:1 and 8.1:1). It colours links and "chack".
+  # Everything else uses the theme's shared neutrals.
+  [params.DocsTheme.colors.light]
+    color-link = "#8A5C2E"
+  [params.DocsTheme.colors.dark]
+    color-link = "#D8A866"
 
 # Top tab bar (from the theme),
 # rendered above the theme's own sidebar+content+ToC layout.
@@ -61,9 +94,13 @@ disableKinds = ["taxonomy", "term"]
   url = "/projects/"
   weight = 2
 [[menu.main]]
+  name = "Contribute"
+  url = "/contribute/"
+  weight = 3
+[[menu.main]]
   name = "GitHub"
   url = "https://github.com/openchack"
-  weight = 3
+  weight = 4
 
 # The MARKDOWN and LLMS output formats come from the theme.
 [outputs]

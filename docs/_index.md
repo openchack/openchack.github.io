@@ -1,11 +1,15 @@
 ---
 title: openchack
-description: "openchack is a chack (Malayalam for sack) of open-source tools, starting with xscan, a security scanner for Crossplane."
+description: "openchack: a chack (Malayalam for sack) of open-source tools, giving back to the community. Starting with xscan, a security scanner for Crossplane."
 ---
 
 # openchack
 
 A *chack* (Malayalam for sack) of open-source tools.
+
+## Why openchack
+
+We learned our craft, and built our careers, on open-source software: Linux and the tools around it. openchack is our way of giving something back: a sack of open-source tools, free for anyone to use, learn from and improve.
 
 Everything here is open source under the [Apache License 2.0](https://github.com/openchack/.github/blob/main/LICENSE) and developed in the open on [GitHub](https://github.com/openchack).
 
@@ -17,3 +21,9 @@ Security scanner for Crossplane. It finds misconfigurations in CI, in rendered c
 
 - Docs: [xscan.openchack.com](https://xscan.openchack.com/)
 - Source: [github.com/openchack/xscan](https://github.com/openchack/xscan)
+
+## Join us
+
+openchack started with a few friends, and we'd like it to grow with the community. You don't need to be an expert, and code is only one way to help: docs, security rules, bug reports, ideas and design all count.
+
+**Not sure where to start?** [Say hello in our Q&A](https://github.com/openchack/xscan/discussions/categories/q-a). Tell us what interests you, and we'll help you find a first task, get set up, and through your first pull request. More on the [Contribute](contribute/) page.

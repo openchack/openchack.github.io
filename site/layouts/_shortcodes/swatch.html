@@ -1,0 +1,4 @@
+{{- /* A colour swatch for docs/brand.md: {{< swatch "#13263F" >}}. */ -}}
+{{- $hex := .Get 0 -}}
+{{- if not (findRE `^#[0-9A-Fa-f]{6}$` $hex) }}{{ errorf "swatch: %q is not a #RRGGBB colour (%s)" $hex .Position }}{{ end -}}
+<span style="display:inline-block;width:1.1em;height:1.1em;border-radius:.25em;vertical-align:-.15em;border:1px solid var(--gray-200);background:{{ $hex | safeCSS }}" aria-hidden="true"></span> <code>{{ $hex }}</code>
