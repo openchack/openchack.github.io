@@ -7,6 +7,7 @@ tokens. How to use them is on **https://openchack.com/brand/**
 - `openchack-mark.svg`: the sack.
 - `openchack-favicon.svg`, `openchack-favicon.png` (64px): the sack on a square canvas.
 - `openchack-avatar.svg`, `openchack-avatar.png` (512px): the sack on Ink, for GitHub and other profiles.
+- `cred-share/`: cred-share's mark for light and dark, avatar and favicon. It has no site of its own, so its files live here. xscan's are in its own repository.
 - `tokens.json`: every brand colour, in the [W3C Design Tokens](https://www.designtokens.org/) format.
 
 The site serves these files at `/brand/`, and its top bar and favicon use
