@@ -1,0 +1,21 @@
+{{- /*
+  An inline SVG diagram with a caption, coloured with the theme's own variables so it
+  follows light and dark. The inner text is the plain-text version, kept for the Markdown
+  copy of the page; the HTML shows the drawing and its aria-label instead.
+
+  {{< diagram src="diagrams/cred-share-exchange.svg" caption="…" >}}
+  ```text
+  …
+  ```
+  {{< /diagram >}}
+*/ -}}
+{{- $_ := .Inner -}}{{/* the inner text is used only by the Markdown copy */}}
+{{- $src := .Get "src" -}}
+{{- $caption := .Get "caption" -}}
+{{- $svg := resources.Get $src -}}
+{{- if not $svg }}{{ errorf "diagram: %q not found under site/assets (%s)" $src .Position }}{{ end -}}
+{{- if not $caption }}{{ errorf "diagram: give it a caption (%s)" .Position }}{{ end -}}
+<figure class="diagram" style="margin:1.5rem 0">
+{{ $svg.Content | safeHTML }}
+<figcaption style="font-size:.875em;color:var(--gray-500);margin-top:.5rem">{{ $caption | markdownify }}</figcaption>
+</figure>

@@ -38,6 +38,9 @@ disableKinds = ["taxonomy", "term"]
     source = "../brand"
     target = "assets/brand"
   [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
     source = "../brand/openchack-favicon.svg"
     target = "static/favicon.svg"
   [[module.mounts]]
