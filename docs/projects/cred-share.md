@@ -25,7 +25,7 @@ paste the message
 - **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
 
 ```sh
-go install github.com/openchack/cred-share@latest
+go install github.com/openchack/cred-share/v2@latest
 ```
 
 - Source, releases and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share)
