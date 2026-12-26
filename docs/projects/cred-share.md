@@ -50,7 +50,7 @@ go install github.com/openchack/cred-share/v2@latest
 
 Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest).
 
-Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share).
+Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share). What's planned and in progress: [cred-share kanban](https://github.com/orgs/openchack/projects/3).
 
 ## Good to know
 

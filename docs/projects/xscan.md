@@ -25,3 +25,4 @@ It also serves its checks to AI assistants over MCP (`xscan mcp`).
 - Docs: [xscan.openchack.com](https://xscan.openchack.com/)
 - Get started: [Getting started](https://xscan.openchack.com/getting-started/)
 - Source and releases: [github.com/openchack/xscan](https://github.com/openchack/xscan)
+- What's planned and in progress: [xscan kanban](https://github.com/orgs/openchack/projects/2)
