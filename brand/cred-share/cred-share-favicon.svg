@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 98 344 344" width="344" height="344">
+  <style>
+    .bubble { fill: #13263F; } .dots { fill: #E6EEF6; }
+    @media (prefers-color-scheme: dark) { .bubble { fill: #E6EEF6; } .dots { fill: #13263F; } }
+  </style>
+  <path class="bubble" d="M136 132 H376 Q420 132 420 176 V312 Q420 356 376 356 H232 L168 404 Q160 410 160 400 V356 H136 Q92 356 92 312 V176 Q92 132 136 132 Z"/>
+  <g class="dots"><circle cx="166" cy="244" r="22"/><circle cx="226" cy="244" r="22"/><circle cx="286" cy="244" r="22"/><circle cx="346" cy="244" r="22"/></g>
+</svg>
