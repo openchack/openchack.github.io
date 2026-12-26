@@ -1,4 +1,4 @@
-module github.com/openchack/openchack.com/site
+module github.com/openchack/openchack.github.io/site
 
 go 1.26.5
 

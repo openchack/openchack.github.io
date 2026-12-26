@@ -36,7 +36,7 @@ disableKinds = ["taxonomy", "term"]
   BookToC = true
   BookSearch = false
   BookComments = false
-  BookRepo = "https://github.com/openchack/openchack.com"
+  BookRepo = "https://github.com/openchack/openchack.github.io"
   # "Edit this page" link. The pages live in ../docs/, outside the site
   # folder the theme's own .Path is relative to, so build it from the
   # page's path within content/ (which mirrors docs/).
