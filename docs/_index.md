@@ -22,6 +22,12 @@ Security scanner for Crossplane. It finds misconfigurations in CI, in rendered c
 - Docs: [xscan.openchack.com](https://xscan.openchack.com/)
 - Source: [github.com/openchack/xscan](https://github.com/openchack/xscan)
 
+### [cred-share](projects/cred-share/)
+
+Share a password, token or file over chat or email, encrypted so only the receiver can read it. No server and no account: two pasted messages, built on age.
+
+- Source: [github.com/openchack/cred-share](https://github.com/openchack/cred-share)
+
 ## Join us
 
 openchack started with a few friends, and we'd like it to grow with the community. You don't need to be an expert, and code is only one way to help: docs, security rules, bug reports, ideas and design all count.
