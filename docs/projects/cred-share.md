@@ -1,13 +1,14 @@
 ---
 title: cred-share
-description: "cred-share shares a password, token or file over chat or email, encrypted so only the receiver can read it. No server, no account."
+description: "A safer way to share a password, token or file over chat or email than pasting it in. No server, no account."
 weight: 2
 ---
 
 # cred-share
 
-**Share a secret over chat or email, encrypted to the receiver.** cred-share is a small command-line tool for when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email. There is no server and no account: you paste two short messages back and forth, and only the receiver can decrypt the second.
+**A safer way to share a secret over chat or email.** It's not a secrets manager or a vault. But when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email, it beats pasting the secret straight in: the chat only ever holds a public key and an encrypted message. There is no server and no account.
 
+{{< diagram src="diagrams/cred-share-exchange.svg" caption="Anyone reading the chat sees only a public key and an encrypted message. Neither one lets them read the secret." >}}
 ```text
 receiver                                  sender
 ────────                                  ──────
@@ -19,6 +20,7 @@ cred-share receive
 paste the message
   → secret printed, or file saved
 ```
+{{< /diagram >}}
 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
@@ -29,3 +31,10 @@ go install github.com/openchack/cred-share/v2@latest
 ```
 
 - Source, releases and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share)
+
+## Good to know
+
+- For secrets you keep or share often, use your team's secrets manager or password manager (Vault, 1Password, Bitwarden) if you have one. cred-share is for a one-off handover.
+- The secret is only as safe as the two computers at either end. Anyone with access to the receiver's computer can read the saved file or the screen.
+- Someone with access to the chat could swap in their own key. If that matters, compare the fingerprint on a call.
+- Rotate the secret after sharing it, if you can.

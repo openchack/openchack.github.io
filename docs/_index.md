@@ -24,7 +24,7 @@ Security scanner for Crossplane. It finds misconfigurations in CI, in rendered c
 
 ### [cred-share](projects/cred-share/)
 
-Share a password, token or file over chat or email, encrypted so only the receiver can read it. No server and no account: two pasted messages, built on age.
+A safer way to share a password, token or file over chat or email than pasting it in. No server and no account: two pasted messages, built on age.
 
 - Source: [github.com/openchack/cred-share](https://github.com/openchack/cred-share)
 
