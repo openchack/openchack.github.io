@@ -20,12 +20,19 @@
       # its height from the top (default 0.5, the centre). cred-share's is
       # 0.411, its dots.
       nameAt: 0.411
+      # Optional, for a name that's drawn rather than typed (xscan): the
+      # logo files, mark and name together, shown at the mark's height in
+      # place of mark + typed name, with the name as their alt text.
+      logoLight: https://xscan.openchack.com/images/xscan-logo.svg
+      logoDark: https://xscan.openchack.com/images/xscan-logo-dark.svg
 */ -}}
 {{- $brand := .Page.Params.brand -}}
 {{- if and (eq .Level 1) $brand -}}
+{{- $logo := $brand.logoLight -}}
 {{- $light := $brand.markLight -}}
-{{- if not $light }}{{ errorf "%s: brand.markLight is required" .Page.File.Path }}{{ end -}}
+{{- if not (or $logo $light) }}{{ errorf "%s: brand.markLight (or brand.logoLight) is required" .Page.File.Path }}{{ end -}}
 {{- $dark := $brand.markDark | default $light -}}
+{{- $logoDark := $brand.logoDark | default $logo -}}
 {{- $style := "" -}}
 {{- with $brand.accent }}{{ $style = printf "--product-accent:%s;" . }}{{ end -}}
 {{- with $brand.accentDark }}{{ $style = printf "%s--product-accent-dark:%s;" $style . }}{{ end -}}
@@ -37,6 +44,7 @@
 .product-title .name{text-box:trim-both ex alphabetic;position:relative;top:calc(var(--mark-height) * var(--name-shift,0))}
 @supports not (text-box:trim-both ex alphabetic){.product-title .name{top:calc(var(--mark-height) * var(--name-shift,0) - .1em)}}
 .product-title img{display:block;height:var(--mark-height);width:auto;margin-inline-end:calc(var(--mark-height) * .15)}
+.product-title img.logo{margin-inline-end:0}
 .product-title .mark-dark,html[data-theme="dark"] .product-title .mark-light{display:none}
 html[data-theme="dark"] .product-title .mark-dark{display:block}
 .product-title .name{color:var(--product-accent,inherit)}
@@ -44,9 +52,14 @@ html[data-theme="dark"] .product-title .name{color:var(--product-accent-dark,var
 </style>
 <h1 id="{{ .Anchor }}" class="product-title"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
   {{- with $brand.home }}<a href="{{ . }}">{{ end }}
+  {{- if $logo }}
+  <img class="logo mark-light" src="{{ $logo }}" alt="{{ .Text }}">
+  <img class="logo mark-dark" src="{{ $logoDark }}" alt="{{ .Text }}">
+  {{- else }}
   <img class="mark-light" src="{{ $light }}" alt="">
   <img class="mark-dark" src="{{ $dark }}" alt="">
   <span class="name">{{ .Text }}</span>
+  {{- end }}
   {{- with $brand.home }}</a>{{ end }}
 </h1>
 {{- else -}}

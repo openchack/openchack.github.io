@@ -3,10 +3,10 @@ title: xscan
 description: "xscan is a security scanner for Crossplane: it finds misconfigurations in CI, rendered compositions and live clusters."
 weight: 1
 brand:
-  markLight: https://xscan.openchack.com/images/xscan-mark.svg
-  markDark: https://xscan.openchack.com/images/xscan-mark-dark.svg
-  accent: "#0F7B6C"
-  accentDark: "#35D0BA"
+  # xscan's name is drawn, so the title shows its logo files (mark and
+  # name), in Ink on light and Mist on dark, as the brand page says.
+  logoLight: https://xscan.openchack.com/images/xscan-logo.svg
+  logoDark: https://xscan.openchack.com/images/xscan-logo-dark.svg
   # The title links to xscan's own site, its home page.
   home: https://xscan.openchack.com/
 ---
