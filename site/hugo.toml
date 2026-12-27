@@ -77,6 +77,8 @@ disableKinds = ["taxonomy", "term"]
     sourceDir = "docs"
     # The JSON-LD describes an Organization; its profiles elsewhere.
     sameAs = ["https://github.com/openchack"]
+    # The top bar's GitHub icon links to the org, not this site's repo.
+    githubURL = "https://github.com/openchack"
 
   # openchack's accent is Jute, from the sack: Jute-deep on light and
   # Jute-light on dark (5.8:1 and 8.1:1). It colours links and "chack".
@@ -86,24 +88,8 @@ disableKinds = ["taxonomy", "term"]
   [params.DocsTheme.colors.dark]
     color-link = "#D8A866"
 
-# Top tab bar (from the theme),
-# rendered above the theme's own sidebar+content+ToC layout.
-[[menu.main]]
-  name = "Overview"
-  url = "/"
-  weight = 1
-[[menu.main]]
-  name = "Projects"
-  url = "/projects/"
-  weight = 2
-[[menu.main]]
-  name = "Contribute"
-  url = "/contribute/"
-  weight = 3
-[[menu.main]]
-  name = "GitHub"
-  url = "https://github.com/openchack"
-  weight = 4
+# No top tab bar: Projects and Contribute are in the sidebar, the logo
+# links to the overview, and the GitHub icon (githubURL) to the org.
 
 # The MARKDOWN and LLMS output formats come from the theme.
 [outputs]
