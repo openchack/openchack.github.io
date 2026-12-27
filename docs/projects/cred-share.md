@@ -2,7 +2,8 @@
 title: cred-share
 description: "A safer way to share a password, token or file over chat or email than pasting it in. No server, no account."
 weight: 2
-# cred-share has no accent: its name stays in the text colour.
+# cred-share has no accent: its name stays in the text colour. No home:
+# this page is cred-share's home page.
 brand:
   markLight: /brand/cred-share/cred-share-mark.svg
   markDark: /brand/cred-share/cred-share-mark-dark.svg

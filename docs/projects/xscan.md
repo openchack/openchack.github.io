@@ -7,6 +7,8 @@ brand:
   markDark: https://xscan.openchack.com/images/xscan-mark-dark.svg
   accent: "#0F7B6C"
   accentDark: "#35D0BA"
+  # The title links to xscan's own site, its home page.
+  home: https://xscan.openchack.com/
 ---
 
 # xscan
