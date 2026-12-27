@@ -3,6 +3,7 @@
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;white-space:pre}
 .ui{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.tdot{animation:tdot 1.2s ease-in-out infinite}.tdot1{animation-delay:.2s}.tdot2{animation-delay:.4s}@keyframes tdot{0%,60%,100%{opacity:.3}30%{opacity:1}}
 .a1{opacity:0}.a1{animation:k1 157.64s linear infinite}@keyframes k1{0%,16.702%{opacity:0}16.703%,44.756%{opacity:1}44.757%,100%{opacity:0}}
 .a2{animation:k2 157.64s step-end infinite}@keyframes k2{0%{transform:translateX(0)}17.718%{transform:translateX(31.2px)}18.167%{transform:translateX(78.0px)}18.776%{transform:translateX(140.4px)}}
 .a3{opacity:0}.a3{animation:k3 157.64s linear infinite}@keyframes k3{0%,19.346%{opacity:0}19.347%,44.756%{opacity:1}44.757%,100%{opacity:0}}
@@ -35,97 +36,105 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 .a30{animation:k30 157.64s step-end infinite}@keyframes k30{0%{transform:translateX(0)}71.558%{transform:translateX(31.2px)}72.007%{transform:translateX(78.0px)}72.616%{transform:translateX(140.4px)}73.010%{transform:translateX(171.6px)}74.614%{transform:translateX(351.0px)}}
 .a31{animation:k31 157.64s linear infinite}@keyframes k31{0%,75.375%{opacity:0}75.376%,96.000%{opacity:1}100.000%,100%{opacity:0}}
 .a32{animation:k32 157.64s linear infinite}@keyframes k32{0%,75.375%{opacity:0}75.376%,96.000%{opacity:1}100.000%,100%{opacity:0}}
-.a33{opacity:0}.a33{animation:k33 157.64s linear infinite}@keyframes k33{0%,0.000%{opacity:0}0.000%,0.952%{opacity:1}0.953%,100%{opacity:0}}
-.a34{opacity:0}.a34{animation:k34 157.64s linear infinite}@keyframes k34{0%,5.795%{opacity:0}5.796%,20.679%{opacity:1}20.680%,100%{opacity:0}}
-.a35{opacity:0}.a35{animation:k35 157.64s linear infinite}@keyframes k35{0%,21.630%{opacity:0}21.631%,39.204%{opacity:1}39.205%,100%{opacity:0}}
-.a36{opacity:0}.a36{animation:k36 157.64s linear infinite}@keyframes k36{0%,40.949%{opacity:0}40.950%,45.898%{opacity:1}45.899%,100%{opacity:0}}
-.a37{opacity:0}.a37{animation:k37 157.64s linear infinite}@keyframes k37{0%,49.913%{opacity:0}49.914%,77.279%{opacity:1}77.280%,100%{opacity:0}}
-.a38{opacity:0}.a38{animation:k38 157.64s linear infinite}@keyframes k38{0%,80.608%{opacity:0}80.609%,88.693%{opacity:1}88.694%,100%{opacity:0}}
-.a39{animation:k39 157.64s linear infinite}@keyframes k39{0%,92.387%{opacity:0}92.388%,96.000%{opacity:1}100.000%,100%{opacity:0}}
-.a40{fill-opacity:0;animation:k40 157.64s linear infinite}@keyframes k40{0%,1.141%{fill-opacity:0}1.142%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a41{fill-opacity:0;animation:k41 157.64s linear infinite}@keyframes k41{0%,1.591%{fill-opacity:0}1.592%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a42{fill-opacity:0;animation:k42 157.64s linear infinite}@keyframes k42{0%,2.067%{fill-opacity:0}2.068%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a43{fill-opacity:0;animation:k43 157.64s linear infinite}@keyframes k43{0%,2.460%{fill-opacity:0}2.461%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a44{fill-opacity:0;animation:k44 157.64s linear infinite}@keyframes k44{0%,2.885%{fill-opacity:0}2.886%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a45{fill-opacity:0;animation:k45 157.64s linear infinite}@keyframes k45{0%,3.152%{fill-opacity:0}3.153%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a46{fill-opacity:0;animation:k46 157.64s linear infinite}@keyframes k46{0%,3.527%{fill-opacity:0}3.528%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a47{fill-opacity:0;animation:k47 157.64s linear infinite}@keyframes k47{0%,4.136%{fill-opacity:0}4.137%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a48{fill-opacity:0;animation:k48 157.64s linear infinite}@keyframes k48{0%,4.450%{fill-opacity:0}4.451%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a49{fill-opacity:0;animation:k49 157.64s linear infinite}@keyframes k49{0%,5.224%{fill-opacity:0}5.225%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
-.a50{opacity:0}.a50{animation:k50 157.64s linear infinite}@keyframes k50{0%,20.678%{opacity:0}20.679%,21.631%{opacity:1}21.632%,100%{opacity:0}}
-.a51{fill-opacity:0;animation:k51 157.64s linear infinite}@keyframes k51{0%,39.394%{fill-opacity:0}39.395%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
-.a52{fill-opacity:0;animation:k52 157.64s linear infinite}@keyframes k52{0%,39.769%{fill-opacity:0}39.770%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
-.a53{fill-opacity:0;animation:k53 157.64s linear infinite}@keyframes k53{0%,40.378%{fill-opacity:0}40.379%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
-.a54{fill-opacity:0;animation:k54 157.64s linear infinite}@keyframes k54{0%,46.404%{fill-opacity:0}46.405%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a55{fill-opacity:0;animation:k55 157.64s linear infinite}@keyframes k55{0%,46.930%{fill-opacity:0}46.931%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a56{fill-opacity:0;animation:k56 157.64s linear infinite}@keyframes k56{0%,47.139%{fill-opacity:0}47.140%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a57{fill-opacity:0;animation:k57 157.64s linear infinite}@keyframes k57{0%,47.532%{fill-opacity:0}47.533%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a58{fill-opacity:0;animation:k58 157.64s linear infinite}@keyframes k58{0%,47.888%{fill-opacity:0}47.889%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a59{fill-opacity:0;animation:k59 157.64s linear infinite}@keyframes k59{0%,48.408%{fill-opacity:0}48.409%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a60{fill-opacity:0;animation:k60 157.64s linear infinite}@keyframes k60{0%,48.933%{fill-opacity:0}48.934%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a61{fill-opacity:0;animation:k61 157.64s linear infinite}@keyframes k61{0%,49.342%{fill-opacity:0}49.343%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
-.a62{fill-opacity:0;animation:k62 157.64s linear infinite}@keyframes k62{0%,77.531%{fill-opacity:0}77.532%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a63{fill-opacity:0;animation:k63 157.64s linear infinite}@keyframes k63{0%,77.907%{fill-opacity:0}77.908%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a64{fill-opacity:0;animation:k64 157.64s linear infinite}@keyframes k64{0%,78.449%{fill-opacity:0}78.450%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a65{fill-opacity:0;animation:k65 157.64s linear infinite}@keyframes k65{0%,78.763%{fill-opacity:0}78.764%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a66{fill-opacity:0;animation:k66 157.64s linear infinite}@keyframes k66{0%,79.119%{fill-opacity:0}79.120%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a67{fill-opacity:0;animation:k67 157.64s linear infinite}@keyframes k67{0%,79.512%{fill-opacity:0}79.513%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a68{fill-opacity:0;animation:k68 157.64s linear infinite}@keyframes k68{0%,80.037%{fill-opacity:0}80.038%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
-.a69{fill-opacity:0;animation:k69 157.64s linear infinite}@keyframes k69{0%,89.009%{fill-opacity:0}89.010%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a70{fill-opacity:0;animation:k70 157.64s linear infinite}@keyframes k70{0%,89.460%{fill-opacity:0}89.461%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a71{fill-opacity:0;animation:k71 157.64s linear infinite}@keyframes k71{0%,90.002%{fill-opacity:0}90.003%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a72{fill-opacity:0;animation:k72 157.64s linear infinite}@keyframes k72{0%,90.316%{fill-opacity:0}90.317%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a73{fill-opacity:0;animation:k73 157.64s linear infinite}@keyframes k73{0%,90.811%{fill-opacity:0}90.812%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a74{fill-opacity:0;animation:k74 157.64s linear infinite}@keyframes k74{0%,91.141%{fill-opacity:0}91.142%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a75{fill-opacity:0;animation:k75 157.64s linear infinite}@keyframes k75{0%,91.816%{fill-opacity:0}91.817%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
-.a76{opacity:0}.a76{animation:k76 157.64s linear infinite}@keyframes k76{0%,0.000%{opacity:0}0.000%,7.319%{opacity:1}7.320%,100%{opacity:0}}
-.a77{opacity:0}.a77{animation:k77 157.64s linear infinite}@keyframes k77{0%,14.038%{opacity:0}14.039%,33.685%{opacity:1}33.686%,100%{opacity:0}}
-.a78{opacity:0}.a78{animation:k78 157.64s linear infinite}@keyframes k78{0%,34.636%{opacity:0}34.637%,51.436%{opacity:1}51.437%,100%{opacity:0}}
-.a79{opacity:0}.a79{animation:k79 157.64s linear infinite}@keyframes k79{0%,57.314%{opacity:0}57.315%,67.689%{opacity:1}67.690%,100%{opacity:0}}
-.a80{opacity:0}.a80{animation:k80 157.64s linear infinite}@keyframes k80{0%,68.639%{opacity:0}68.640%,82.132%{opacity:1}82.133%,100%{opacity:0}}
-.a81{animation:k81 157.64s linear infinite}@keyframes k81{0%,87.170%{opacity:0}87.171%,96.000%{opacity:1}100.000%,100%{opacity:0}}
-.a82{fill-opacity:0;animation:k82 157.64s linear infinite}@keyframes k82{0%,7.635%{fill-opacity:0}7.636%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a83{fill-opacity:0;animation:k83 157.64s linear infinite}@keyframes k83{0%,8.010%{fill-opacity:0}8.011%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a84{fill-opacity:0;animation:k84 157.64s linear infinite}@keyframes k84{0%,8.353%{fill-opacity:0}8.354%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a85{fill-opacity:0;animation:k85 157.64s linear infinite}@keyframes k85{0%,8.667%{fill-opacity:0}8.668%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a86{fill-opacity:0;animation:k86 157.64s linear infinite}@keyframes k86{0%,9.162%{fill-opacity:0}9.163%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a87{fill-opacity:0;animation:k87 157.64s linear infinite}@keyframes k87{0%,9.618%{fill-opacity:0}9.619%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a88{fill-opacity:0;animation:k88 157.64s linear infinite}@keyframes k88{0%,9.994%{fill-opacity:0}9.995%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a89{fill-opacity:0;animation:k89 157.64s linear infinite}@keyframes k89{0%,10.403%{fill-opacity:0}10.404%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a90{fill-opacity:0;animation:k90 157.64s linear infinite}@keyframes k90{0%,10.879%{fill-opacity:0}10.880%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a91{fill-opacity:0;animation:k91 157.64s linear infinite}@keyframes k91{0%,11.513%{fill-opacity:0}11.514%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a92{fill-opacity:0;animation:k92 157.64s linear infinite}@keyframes k92{0%,11.843%{fill-opacity:0}11.844%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a93{fill-opacity:0;animation:k93 157.64s linear infinite}@keyframes k93{0%,12.293%{fill-opacity:0}12.294%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a94{fill-opacity:0;animation:k94 157.64s linear infinite}@keyframes k94{0%,12.569%{fill-opacity:0}12.570%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a95{fill-opacity:0;animation:k95 157.64s linear infinite}@keyframes k95{0%,13.042%{fill-opacity:0}13.043%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a96{fill-opacity:0;animation:k96 157.64s linear infinite}@keyframes k96{0%,13.467%{fill-opacity:0}13.468%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
-.a97{opacity:0}.a97{animation:k97 157.64s linear infinite}@keyframes k97{0%,33.684%{opacity:0}33.685%,34.637%{opacity:1}34.638%,100%{opacity:0}}
-.a98{fill-opacity:0;animation:k98 157.64s linear infinite}@keyframes k98{0%,51.562%{fill-opacity:0}51.563%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a99{fill-opacity:0;animation:k99 157.64s linear infinite}@keyframes k99{0%,51.938%{fill-opacity:0}51.939%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a100{fill-opacity:0;animation:k100 157.64s linear infinite}@keyframes k100{0%,52.147%{fill-opacity:0}52.148%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a101{fill-opacity:0;animation:k101 157.64s linear infinite}@keyframes k101{0%,52.699%{fill-opacity:0}52.700%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a102{fill-opacity:0;animation:k102 157.64s linear infinite}@keyframes k102{0%,53.124%{fill-opacity:0}53.125%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a103{fill-opacity:0;animation:k103 157.64s linear infinite}@keyframes k103{0%,53.454%{fill-opacity:0}53.455%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a104{fill-opacity:0;animation:k104 157.64s linear infinite}@keyframes k104{0%,53.904%{fill-opacity:0}53.905%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a105{fill-opacity:0;animation:k105 157.64s linear infinite}@keyframes k105{0%,54.380%{fill-opacity:0}54.381%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a106{fill-opacity:0;animation:k106 157.64s linear infinite}@keyframes k106{0%,54.694%{fill-opacity:0}54.695%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a107{fill-opacity:0;animation:k107 157.64s linear infinite}@keyframes k107{0%,55.119%{fill-opacity:0}55.120%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a108{fill-opacity:0;animation:k108 157.64s linear infinite}@keyframes k108{0%,55.386%{fill-opacity:0}55.387%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a109{fill-opacity:0;animation:k109 157.64s linear infinite}@keyframes k109{0%,55.836%{fill-opacity:0}55.837%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a110{fill-opacity:0;animation:k110 157.64s linear infinite}@keyframes k110{0%,56.112%{fill-opacity:0}56.113%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a111{fill-opacity:0;animation:k111 157.64s linear infinite}@keyframes k111{0%,56.743%{fill-opacity:0}56.744%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
-.a112{opacity:0}.a112{animation:k112 157.64s linear infinite}@keyframes k112{0%,67.688%{opacity:0}67.689%,68.640%{opacity:1}68.641%,100%{opacity:0}}
-.a113{fill-opacity:0;animation:k113 157.64s linear infinite}@keyframes k113{0%,82.448%{fill-opacity:0}82.449%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a114{fill-opacity:0;animation:k114 157.64s linear infinite}@keyframes k114{0%,82.748%{fill-opacity:0}82.749%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a115{fill-opacity:0;animation:k115 157.64s linear infinite}@keyframes k115{0%,83.291%{fill-opacity:0}83.292%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a116{fill-opacity:0;animation:k116 157.64s linear infinite}@keyframes k116{0%,83.684%{fill-opacity:0}83.685%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a117{fill-opacity:0;animation:k117 157.64s linear infinite}@keyframes k117{0%,84.039%{fill-opacity:0}84.040%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a118{fill-opacity:0;animation:k118 157.64s linear infinite}@keyframes k118{0%,84.433%{fill-opacity:0}84.434%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a119{fill-opacity:0;animation:k119 157.64s linear infinite}@keyframes k119{0%,84.883%{fill-opacity:0}84.884%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a120{fill-opacity:0;animation:k120 157.64s linear infinite}@keyframes k120{0%,85.292%{fill-opacity:0}85.293%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a121{fill-opacity:0;animation:k121 157.64s linear infinite}@keyframes k121{0%,85.685%{fill-opacity:0}85.686%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a122{fill-opacity:0;animation:k122 157.64s linear infinite}@keyframes k122{0%,86.599%{fill-opacity:0}86.600%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
-.a123{animation:k123 157.64s linear infinite}@keyframes k123{0%,15.941%{opacity:0}15.942%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a33{opacity:0}.a33{animation:k33 157.64s linear infinite}@keyframes k33{0%,7.318%{opacity:0}7.319%,14.039%{opacity:1}14.040%,100%{opacity:0}}
+.a34{opacity:0}.a34{animation:k34 157.64s linear infinite}@keyframes k34{0%,51.435%{opacity:0}51.436%,57.315%{opacity:1}57.316%,100%{opacity:0}}
+.a35{opacity:0}.a35{animation:k35 157.64s linear infinite}@keyframes k35{0%,82.131%{opacity:0}82.132%,87.171%{opacity:1}87.172%,100%{opacity:0}}
+.a36{opacity:0}.a36{animation:k36 157.64s linear infinite}@keyframes k36{0%,0.000%{opacity:0}0.000%,0.952%{opacity:1}0.953%,100%{opacity:0}}
+.a37{opacity:0}.a37{animation:k37 157.64s linear infinite}@keyframes k37{0%,5.795%{opacity:0}5.796%,20.679%{opacity:1}20.680%,100%{opacity:0}}
+.a38{opacity:0}.a38{animation:k38 157.64s linear infinite}@keyframes k38{0%,21.630%{opacity:0}21.631%,39.204%{opacity:1}39.205%,100%{opacity:0}}
+.a39{opacity:0}.a39{animation:k39 157.64s linear infinite}@keyframes k39{0%,40.949%{opacity:0}40.950%,45.898%{opacity:1}45.899%,100%{opacity:0}}
+.a40{opacity:0}.a40{animation:k40 157.64s linear infinite}@keyframes k40{0%,49.913%{opacity:0}49.914%,77.279%{opacity:1}77.280%,100%{opacity:0}}
+.a41{opacity:0}.a41{animation:k41 157.64s linear infinite}@keyframes k41{0%,80.608%{opacity:0}80.609%,88.693%{opacity:1}88.694%,100%{opacity:0}}
+.a42{animation:k42 157.64s linear infinite}@keyframes k42{0%,92.387%{opacity:0}92.388%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a43{fill-opacity:0;animation:k43 157.64s linear infinite}@keyframes k43{0%,1.141%{fill-opacity:0}1.142%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a44{fill-opacity:0;animation:k44 157.64s linear infinite}@keyframes k44{0%,1.591%{fill-opacity:0}1.592%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a45{fill-opacity:0;animation:k45 157.64s linear infinite}@keyframes k45{0%,2.067%{fill-opacity:0}2.068%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a46{fill-opacity:0;animation:k46 157.64s linear infinite}@keyframes k46{0%,2.460%{fill-opacity:0}2.461%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a47{fill-opacity:0;animation:k47 157.64s linear infinite}@keyframes k47{0%,2.885%{fill-opacity:0}2.886%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a48{fill-opacity:0;animation:k48 157.64s linear infinite}@keyframes k48{0%,3.152%{fill-opacity:0}3.153%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a49{fill-opacity:0;animation:k49 157.64s linear infinite}@keyframes k49{0%,3.527%{fill-opacity:0}3.528%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a50{fill-opacity:0;animation:k50 157.64s linear infinite}@keyframes k50{0%,4.136%{fill-opacity:0}4.137%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a51{fill-opacity:0;animation:k51 157.64s linear infinite}@keyframes k51{0%,4.450%{fill-opacity:0}4.451%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a52{fill-opacity:0;animation:k52 157.64s linear infinite}@keyframes k52{0%,5.224%{fill-opacity:0}5.225%,5.796%{fill-opacity:1}5.797%,100%{fill-opacity:0}}
+.a53{opacity:0}.a53{animation:k53 157.64s linear infinite}@keyframes k53{0%,20.678%{opacity:0}20.679%,21.631%{opacity:1}21.632%,100%{opacity:0}}
+.a54{fill-opacity:0;animation:k54 157.64s linear infinite}@keyframes k54{0%,39.394%{fill-opacity:0}39.395%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
+.a55{fill-opacity:0;animation:k55 157.64s linear infinite}@keyframes k55{0%,39.769%{fill-opacity:0}39.770%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
+.a56{fill-opacity:0;animation:k56 157.64s linear infinite}@keyframes k56{0%,40.378%{fill-opacity:0}40.379%,40.950%{fill-opacity:1}40.951%,100%{fill-opacity:0}}
+.a57{fill-opacity:0;animation:k57 157.64s linear infinite}@keyframes k57{0%,46.404%{fill-opacity:0}46.405%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a58{fill-opacity:0;animation:k58 157.64s linear infinite}@keyframes k58{0%,46.930%{fill-opacity:0}46.931%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a59{fill-opacity:0;animation:k59 157.64s linear infinite}@keyframes k59{0%,47.139%{fill-opacity:0}47.140%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a60{fill-opacity:0;animation:k60 157.64s linear infinite}@keyframes k60{0%,47.532%{fill-opacity:0}47.533%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a61{fill-opacity:0;animation:k61 157.64s linear infinite}@keyframes k61{0%,47.888%{fill-opacity:0}47.889%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a62{fill-opacity:0;animation:k62 157.64s linear infinite}@keyframes k62{0%,48.408%{fill-opacity:0}48.409%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a63{fill-opacity:0;animation:k63 157.64s linear infinite}@keyframes k63{0%,48.933%{fill-opacity:0}48.934%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a64{fill-opacity:0;animation:k64 157.64s linear infinite}@keyframes k64{0%,49.342%{fill-opacity:0}49.343%,49.914%{fill-opacity:1}49.915%,100%{fill-opacity:0}}
+.a65{fill-opacity:0;animation:k65 157.64s linear infinite}@keyframes k65{0%,77.531%{fill-opacity:0}77.532%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a66{fill-opacity:0;animation:k66 157.64s linear infinite}@keyframes k66{0%,77.907%{fill-opacity:0}77.908%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a67{fill-opacity:0;animation:k67 157.64s linear infinite}@keyframes k67{0%,78.449%{fill-opacity:0}78.450%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a68{fill-opacity:0;animation:k68 157.64s linear infinite}@keyframes k68{0%,78.763%{fill-opacity:0}78.764%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a69{fill-opacity:0;animation:k69 157.64s linear infinite}@keyframes k69{0%,79.119%{fill-opacity:0}79.120%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a70{fill-opacity:0;animation:k70 157.64s linear infinite}@keyframes k70{0%,79.512%{fill-opacity:0}79.513%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a71{fill-opacity:0;animation:k71 157.64s linear infinite}@keyframes k71{0%,80.037%{fill-opacity:0}80.038%,80.609%{fill-opacity:1}80.610%,100%{fill-opacity:0}}
+.a72{fill-opacity:0;animation:k72 157.64s linear infinite}@keyframes k72{0%,89.009%{fill-opacity:0}89.010%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a73{fill-opacity:0;animation:k73 157.64s linear infinite}@keyframes k73{0%,89.460%{fill-opacity:0}89.461%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a74{fill-opacity:0;animation:k74 157.64s linear infinite}@keyframes k74{0%,90.002%{fill-opacity:0}90.003%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a75{fill-opacity:0;animation:k75 157.64s linear infinite}@keyframes k75{0%,90.316%{fill-opacity:0}90.317%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a76{fill-opacity:0;animation:k76 157.64s linear infinite}@keyframes k76{0%,90.811%{fill-opacity:0}90.812%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a77{fill-opacity:0;animation:k77 157.64s linear infinite}@keyframes k77{0%,91.141%{fill-opacity:0}91.142%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a78{fill-opacity:0;animation:k78 157.64s linear infinite}@keyframes k78{0%,91.816%{fill-opacity:0}91.817%,92.388%{fill-opacity:1}92.389%,100%{fill-opacity:0}}
+.a79{opacity:0}.a79{animation:k79 157.64s linear infinite}@keyframes k79{0%,0.951%{opacity:0}0.952%,5.796%{opacity:1}5.797%,100%{opacity:0}}
+.a80{opacity:0}.a80{animation:k80 157.64s linear infinite}@keyframes k80{0%,39.203%{opacity:0}39.204%,40.950%{opacity:1}40.951%,100%{opacity:0}}
+.a81{opacity:0}.a81{animation:k81 157.64s linear infinite}@keyframes k81{0%,45.897%{opacity:0}45.898%,49.914%{opacity:1}49.915%,100%{opacity:0}}
+.a82{opacity:0}.a82{animation:k82 157.64s linear infinite}@keyframes k82{0%,77.278%{opacity:0}77.279%,80.609%{opacity:1}80.610%,100%{opacity:0}}
+.a83{opacity:0}.a83{animation:k83 157.64s linear infinite}@keyframes k83{0%,88.692%{opacity:0}88.693%,92.388%{opacity:1}92.389%,100%{opacity:0}}
+.a84{opacity:0}.a84{animation:k84 157.64s linear infinite}@keyframes k84{0%,0.000%{opacity:0}0.000%,7.319%{opacity:1}7.320%,100%{opacity:0}}
+.a85{opacity:0}.a85{animation:k85 157.64s linear infinite}@keyframes k85{0%,14.038%{opacity:0}14.039%,33.685%{opacity:1}33.686%,100%{opacity:0}}
+.a86{opacity:0}.a86{animation:k86 157.64s linear infinite}@keyframes k86{0%,34.636%{opacity:0}34.637%,51.436%{opacity:1}51.437%,100%{opacity:0}}
+.a87{opacity:0}.a87{animation:k87 157.64s linear infinite}@keyframes k87{0%,57.314%{opacity:0}57.315%,67.689%{opacity:1}67.690%,100%{opacity:0}}
+.a88{opacity:0}.a88{animation:k88 157.64s linear infinite}@keyframes k88{0%,68.639%{opacity:0}68.640%,82.132%{opacity:1}82.133%,100%{opacity:0}}
+.a89{animation:k89 157.64s linear infinite}@keyframes k89{0%,87.170%{opacity:0}87.171%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a90{fill-opacity:0;animation:k90 157.64s linear infinite}@keyframes k90{0%,7.635%{fill-opacity:0}7.636%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a91{fill-opacity:0;animation:k91 157.64s linear infinite}@keyframes k91{0%,8.010%{fill-opacity:0}8.011%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a92{fill-opacity:0;animation:k92 157.64s linear infinite}@keyframes k92{0%,8.353%{fill-opacity:0}8.354%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a93{fill-opacity:0;animation:k93 157.64s linear infinite}@keyframes k93{0%,8.667%{fill-opacity:0}8.668%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a94{fill-opacity:0;animation:k94 157.64s linear infinite}@keyframes k94{0%,9.162%{fill-opacity:0}9.163%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a95{fill-opacity:0;animation:k95 157.64s linear infinite}@keyframes k95{0%,9.618%{fill-opacity:0}9.619%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a96{fill-opacity:0;animation:k96 157.64s linear infinite}@keyframes k96{0%,9.994%{fill-opacity:0}9.995%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a97{fill-opacity:0;animation:k97 157.64s linear infinite}@keyframes k97{0%,10.403%{fill-opacity:0}10.404%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a98{fill-opacity:0;animation:k98 157.64s linear infinite}@keyframes k98{0%,10.879%{fill-opacity:0}10.880%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a99{fill-opacity:0;animation:k99 157.64s linear infinite}@keyframes k99{0%,11.513%{fill-opacity:0}11.514%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a100{fill-opacity:0;animation:k100 157.64s linear infinite}@keyframes k100{0%,11.843%{fill-opacity:0}11.844%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a101{fill-opacity:0;animation:k101 157.64s linear infinite}@keyframes k101{0%,12.293%{fill-opacity:0}12.294%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a102{fill-opacity:0;animation:k102 157.64s linear infinite}@keyframes k102{0%,12.569%{fill-opacity:0}12.570%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a103{fill-opacity:0;animation:k103 157.64s linear infinite}@keyframes k103{0%,13.042%{fill-opacity:0}13.043%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a104{fill-opacity:0;animation:k104 157.64s linear infinite}@keyframes k104{0%,13.467%{fill-opacity:0}13.468%,14.039%{fill-opacity:1}14.040%,100%{fill-opacity:0}}
+.a105{opacity:0}.a105{animation:k105 157.64s linear infinite}@keyframes k105{0%,33.684%{opacity:0}33.685%,34.637%{opacity:1}34.638%,100%{opacity:0}}
+.a106{fill-opacity:0;animation:k106 157.64s linear infinite}@keyframes k106{0%,51.562%{fill-opacity:0}51.563%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a107{fill-opacity:0;animation:k107 157.64s linear infinite}@keyframes k107{0%,51.938%{fill-opacity:0}51.939%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a108{fill-opacity:0;animation:k108 157.64s linear infinite}@keyframes k108{0%,52.147%{fill-opacity:0}52.148%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a109{fill-opacity:0;animation:k109 157.64s linear infinite}@keyframes k109{0%,52.699%{fill-opacity:0}52.700%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a110{fill-opacity:0;animation:k110 157.64s linear infinite}@keyframes k110{0%,53.124%{fill-opacity:0}53.125%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a111{fill-opacity:0;animation:k111 157.64s linear infinite}@keyframes k111{0%,53.454%{fill-opacity:0}53.455%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a112{fill-opacity:0;animation:k112 157.64s linear infinite}@keyframes k112{0%,53.904%{fill-opacity:0}53.905%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a113{fill-opacity:0;animation:k113 157.64s linear infinite}@keyframes k113{0%,54.380%{fill-opacity:0}54.381%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a114{fill-opacity:0;animation:k114 157.64s linear infinite}@keyframes k114{0%,54.694%{fill-opacity:0}54.695%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a115{fill-opacity:0;animation:k115 157.64s linear infinite}@keyframes k115{0%,55.119%{fill-opacity:0}55.120%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a116{fill-opacity:0;animation:k116 157.64s linear infinite}@keyframes k116{0%,55.386%{fill-opacity:0}55.387%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a117{fill-opacity:0;animation:k117 157.64s linear infinite}@keyframes k117{0%,55.836%{fill-opacity:0}55.837%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a118{fill-opacity:0;animation:k118 157.64s linear infinite}@keyframes k118{0%,56.112%{fill-opacity:0}56.113%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a119{fill-opacity:0;animation:k119 157.64s linear infinite}@keyframes k119{0%,56.743%{fill-opacity:0}56.744%,57.315%{fill-opacity:1}57.316%,100%{fill-opacity:0}}
+.a120{opacity:0}.a120{animation:k120 157.64s linear infinite}@keyframes k120{0%,67.688%{opacity:0}67.689%,68.640%{opacity:1}68.641%,100%{opacity:0}}
+.a121{fill-opacity:0;animation:k121 157.64s linear infinite}@keyframes k121{0%,82.448%{fill-opacity:0}82.449%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a122{fill-opacity:0;animation:k122 157.64s linear infinite}@keyframes k122{0%,82.748%{fill-opacity:0}82.749%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a123{fill-opacity:0;animation:k123 157.64s linear infinite}@keyframes k123{0%,83.291%{fill-opacity:0}83.292%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a124{fill-opacity:0;animation:k124 157.64s linear infinite}@keyframes k124{0%,83.684%{fill-opacity:0}83.685%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a125{fill-opacity:0;animation:k125 157.64s linear infinite}@keyframes k125{0%,84.039%{fill-opacity:0}84.040%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a126{fill-opacity:0;animation:k126 157.64s linear infinite}@keyframes k126{0%,84.433%{fill-opacity:0}84.434%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a127{fill-opacity:0;animation:k127 157.64s linear infinite}@keyframes k127{0%,84.883%{fill-opacity:0}84.884%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a128{fill-opacity:0;animation:k128 157.64s linear infinite}@keyframes k128{0%,85.292%{fill-opacity:0}85.293%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a129{fill-opacity:0;animation:k129 157.64s linear infinite}@keyframes k129{0%,85.685%{fill-opacity:0}85.686%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a130{fill-opacity:0;animation:k130 157.64s linear infinite}@keyframes k130{0%,86.599%{fill-opacity:0}86.600%,87.171%{fill-opacity:1}87.172%,100%{fill-opacity:0}}
+.a131{animation:k131 157.64s linear infinite}@keyframes k131{0%,15.941%{opacity:0}15.942%,96.000%{opacity:1}100.000%,100%{opacity:0}}
 .malice0{animation:malice0 157.64s linear infinite;transform:translateY(-540px)}@keyframes malice0{0%,5.795%{opacity:0;transform:translateY(8px)}6.177%{opacity:1;transform:translateY(0)}14.039%{transform:translateY(-0px)}14.610%{transform:translateY(-58px)}21.631%{transform:translateY(-58px)}22.202%{transform:translateY(-116px)}34.637%{transform:translateY(-116px)}35.208%{transform:translateY(-174px)}40.950%{transform:translateY(-174px)}41.521%{transform:translateY(-214px)}44.756%{transform:translateY(-214px)}45.327%{transform:translateY(-246px)}49.914%{transform:translateY(-246px)}50.485%{transform:translateY(-286px)}57.315%{transform:translateY(-286px)}57.886%{transform:translateY(-344px)}68.640%{transform:translateY(-344px)}69.211%{transform:translateY(-402px)}80.609%{transform:translateY(-402px)}81.180%{transform:translateY(-442px)}87.171%{transform:translateY(-442px)}87.742%{transform:translateY(-500px)}92.388%{transform:translateY(-500px)}92.959%{transform:translateY(-540px)}96%{opacity:1;transform:translateY(-540px)}100%{opacity:0;transform:translateY(-540px)}}
 .malice1{animation:malice1 157.64s linear infinite;transform:translateY(-482px)}@keyframes malice1{0%,14.038%{opacity:0;transform:translateY(8px)}14.419%{opacity:1;transform:translateY(0)}21.631%{transform:translateY(-0px)}22.202%{transform:translateY(-58px)}34.637%{transform:translateY(-58px)}35.208%{transform:translateY(-116px)}40.950%{transform:translateY(-116px)}41.521%{transform:translateY(-156px)}44.756%{transform:translateY(-156px)}45.327%{transform:translateY(-188px)}49.914%{transform:translateY(-188px)}50.485%{transform:translateY(-228px)}57.315%{transform:translateY(-228px)}57.886%{transform:translateY(-286px)}68.640%{transform:translateY(-286px)}69.211%{transform:translateY(-344px)}80.609%{transform:translateY(-344px)}81.180%{transform:translateY(-384px)}87.171%{transform:translateY(-384px)}87.742%{transform:translateY(-442px)}92.388%{transform:translateY(-442px)}92.959%{transform:translateY(-482px)}96%{opacity:1;transform:translateY(-482px)}100%{opacity:0;transform:translateY(-482px)}}
 .malice2{animation:malice2 157.64s linear infinite;transform:translateY(-424px)}@keyframes malice2{0%,21.630%{opacity:0;transform:translateY(8px)}22.011%{opacity:1;transform:translateY(0)}34.637%{transform:translateY(-0px)}35.208%{transform:translateY(-58px)}40.950%{transform:translateY(-58px)}41.521%{transform:translateY(-98px)}44.756%{transform:translateY(-98px)}45.327%{transform:translateY(-130px)}49.914%{transform:translateY(-130px)}50.485%{transform:translateY(-170px)}57.315%{transform:translateY(-170px)}57.886%{transform:translateY(-228px)}68.640%{transform:translateY(-228px)}69.211%{transform:translateY(-286px)}80.609%{transform:translateY(-286px)}81.180%{transform:translateY(-326px)}87.171%{transform:translateY(-326px)}87.742%{transform:translateY(-384px)}92.388%{transform:translateY(-384px)}92.959%{transform:translateY(-424px)}96%{opacity:1;transform:translateY(-424px)}100%{opacity:0;transform:translateY(-424px)}}
@@ -158,40 +167,43 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 <circle cx="27.0" cy="22.0" r="11" fill="#5A6B80"/><text class="ui" x="27.0" y="26.5" fill="#E6EEF6" font-size="12" font-weight="700" text-anchor="middle">B</text>
 <text class="ui" x="48.0" y="27.0" fill="#E6EEF6" font-size="14" font-weight="700">Bob</text>
 <text class="ui" x="519.2" y="26.0" fill="#9FB4CC" font-size="12" text-anchor="end">Alice's computer</text>
+<g class="typing-bob a33"><text class="ui" x="79.4" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="123.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="130.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="137.4" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-bob a34"><text class="ui" x="79.4" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="123.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="130.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="137.4" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-bob a35"><text class="ui" x="79.4" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="123.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="130.4" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="137.4" cy="23.5" r="2" fill="#9FB4CC"/></g>
 <g clip-path="url(#msgs-alice)">
 <g class="malice0"><rect x="118.9" y="256.0" width="400.3" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="132.9" y="276.0" fill="#E6EEF6" font-size="14">Hey Bob, could you send me the staging DB password?</text></g>
 <g class="malice1"><rect x="16.0" y="238.0" width="400.3" height="48" rx="15" fill="#13263F"/><text class="ui" x="30.0" y="258.0" fill="#E6EEF6" font-size="14">Sure, but not in plain chat. Run cred-share receive</text><text class="ui" x="30.0" y="276.0" fill="#E6EEF6" font-size="14">and send me your key.</text></g>
-<g class="malice2"><rect x="101.2" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="115.2" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">age1xghxz7e7cucfhm99xs9dyhztd7sscvwu7k26a6rpjd390f</text>
-<text class="" x="115.2" y="276.0" fill="#E6EEF6" textLength="93.6" lengthAdjust="spacingAndGlyphs">qc9alqmxcs0t</text>
+<g class="malice2"><rect x="101.2" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="115.2" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">age1f7zqsw5042mkpzawnl2tc93y7x2uzurtcxy2cuwz3az8jq</text>
+<text class="" x="115.2" y="276.0" fill="#E6EEF6" textLength="93.6" lengthAdjust="spacingAndGlyphs">253dksw6e0ze</text>
 </g>
-<g class="malice3"><rect x="16.0" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="30.0" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSArY0</text>
-<text class="" x="30.0" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">1yMkd…</text>
+<g class="malice3"><rect x="16.0" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="30.0" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBZNG</text>
+<text class="" x="30.0" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">E0WVp…</text>
 </g>
 <g class="malice4"><rect x="381.7" y="256.0" width="137.5" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="395.7" y="276.0" fill="#E6EEF6" font-size="14">Got it, thanks!</text></g>
 <g class="malice5"><line x1="16.0" y1="275.0" x2="519.2" y2="275.0" stroke="#1E3A5C"/><rect x="226.4" y="264.0" width="82.4" height="22" rx="11" fill="#13263F" stroke="#1E3A5C"/><text class="ui" x="267.6" y="279.0" fill="#9FB4CC" font-size="12" font-weight="700" text-anchor="middle">Next day</text></g>
 <g class="malice6"><rect x="184.6" y="256.0" width="334.6" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="198.6" y="276.0" fill="#E6EEF6" font-size="14">Morning! Could I get the deploy token too?</text></g>
 <g class="malice7"><rect x="16.0" y="238.0" width="414.9" height="48" rx="15" fill="#13263F"/><text class="ui" x="30.0" y="258.0" fill="#E6EEF6" font-size="14">On it. I saved your key last time, no need to send it</text><text class="ui" x="30.0" y="276.0" fill="#E6EEF6" font-size="14">again.</text></g>
-<g class="malice8"><rect x="16.0" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="30.0" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBKc3</text>
-<text class="" x="30.0" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">F6NW8…</text>
+<g class="malice8"><rect x="16.0" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="30.0" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSA0WE</text>
+<text class="" x="30.0" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">5uNzR…</text>
 </g>
 <g class="malice9"><rect x="250.3" y="256.0" width="268.9" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="264.3" y="276.0" fill="#E6EEF6" font-size="14">That was quick! No key this time?</text></g>
 <g class="malice10"><rect x="16.0" y="238.0" width="334.6" height="48" rx="15" fill="#13263F"/><text class="ui" x="30.0" y="258.0" fill="#E6EEF6" font-size="14">Saved as alice. And the chat only ever saw</text><text class="ui" x="30.0" y="276.0" fill="#E6EEF6" font-size="14">ciphertext.</text></g>
 <g class="malice11"><rect x="213.8" y="256.0" width="305.4" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="227.8" y="276.0" fill="#E6EEF6" font-size="14">Nice. I&#39;ll rotate it after the deploy.</text></g>
 </g>
 <g class="composer" data-who="Alice"><rect x="16.0" y="302.0" width="503.2" height="56.0" rx="15" fill="#13263F" stroke="#1E3A5C"/>
-<text class="ui a33" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
-<text class="ui a34" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
-<text class="ui a35" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
 <text class="ui a36" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
 <text class="ui a37" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
 <text class="ui a38" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
 <text class="ui a39" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
-<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a40">Hey</tspan><tspan class="a41"> Bob,</tspan><tspan class="a42"> could</tspan><tspan class="a43"> you</tspan><tspan class="a44"> send</tspan><tspan class="a45"> me</tspan><tspan class="a46"> the</tspan><tspan class="a47"> staging</tspan><tspan class="a48"> DB</tspan><tspan class="a49"> password?</tspan></text>
-<text class="a50" x="30.0" y="322.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1xghxz7e7cucfhm99xs9dyhztd7sscvwu7k26a6rpjd390fqc9alqmxc…</text>
-<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a51">Got</tspan><tspan class="a52"> it,</tspan><tspan class="a53"> thanks!</tspan></text>
-<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a54">Morning!</tspan><tspan class="a55"> Could</tspan><tspan class="a56"> I</tspan><tspan class="a57"> get</tspan><tspan class="a58"> the</tspan><tspan class="a59"> deploy</tspan><tspan class="a60"> token</tspan><tspan class="a61"> too?</tspan></text>
-<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a62">That</tspan><tspan class="a63"> was</tspan><tspan class="a64"> quick!</tspan><tspan class="a65"> No</tspan><tspan class="a66"> key</tspan><tspan class="a67"> this</tspan><tspan class="a68"> time?</tspan></text>
-<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a69">Nice.</tspan><tspan class="a70"> I&#39;ll</tspan><tspan class="a71"> rotate</tspan><tspan class="a72"> it</tspan><tspan class="a73"> after</tspan><tspan class="a74"> the</tspan><tspan class="a75"> deploy.</tspan></text>
+<text class="ui a40" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
+<text class="ui a41" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
+<text class="ui a42" x="30.0" y="322.0" fill="#9FB4CC" font-size="14">Message Bob</text>
+<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a43">Hey</tspan><tspan class="a44"> Bob,</tspan><tspan class="a45"> could</tspan><tspan class="a46"> you</tspan><tspan class="a47"> send</tspan><tspan class="a48"> me</tspan><tspan class="a49"> the</tspan><tspan class="a50"> staging</tspan><tspan class="a51"> DB</tspan><tspan class="a52"> password?</tspan></text>
+<text class="a53" x="30.0" y="322.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1f7zqsw5042mkpzawnl2tc93y7x2uzurtcxy2cuwz3az8jq253dksw6e…</text>
+<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a54">Got</tspan><tspan class="a55"> it,</tspan><tspan class="a56"> thanks!</tspan></text>
+<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a57">Morning!</tspan><tspan class="a58"> Could</tspan><tspan class="a59"> I</tspan><tspan class="a60"> get</tspan><tspan class="a61"> the</tspan><tspan class="a62"> deploy</tspan><tspan class="a63"> token</tspan><tspan class="a64"> too?</tspan></text>
+<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a65">That</tspan><tspan class="a66"> was</tspan><tspan class="a67"> quick!</tspan><tspan class="a68"> No</tspan><tspan class="a69"> key</tspan><tspan class="a70"> this</tspan><tspan class="a71"> time?</tspan></text>
+<text class="ui" x="30.0" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a72">Nice.</tspan><tspan class="a73"> I&#39;ll</tspan><tspan class="a74"> rotate</tspan><tspan class="a75"> it</tspan><tspan class="a76"> after</tspan><tspan class="a77"> the</tspan><tspan class="a78"> deploy.</tspan></text>
 </g><!-- end composer -->
 <clipPath id="msgs-bob"><rect x="559.2" y="44.0" width="535.2" height="250.0"/></clipPath>
 <rect x="559.95" y="0.75" width="533.7" height="368.5" rx="12" fill="#0B1A2E" stroke="#5A6B80" stroke-width="1.5"/>
@@ -199,40 +211,45 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 <circle cx="586.2" cy="22.0" r="11" fill="#5A6B80"/><text class="ui" x="586.2" y="26.5" fill="#E6EEF6" font-size="12" font-weight="700" text-anchor="middle">A</text>
 <text class="ui" x="607.2" y="27.0" fill="#E6EEF6" font-size="14" font-weight="700">Alice</text>
 <text class="ui" x="1078.4" y="26.0" fill="#9FB4CC" font-size="12" text-anchor="end">Bob's computer</text>
+<g class="typing-alice a79"><text class="ui" x="654.2" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="698.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="705.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="712.2" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-alice a80"><text class="ui" x="654.2" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="698.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="705.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="712.2" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-alice a81"><text class="ui" x="654.2" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="698.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="705.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="712.2" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-alice a82"><text class="ui" x="654.2" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="698.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="705.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="712.2" cy="23.5" r="2" fill="#9FB4CC"/></g>
+<g class="typing-alice a83"><text class="ui" x="654.2" y="26.5" fill="#9FB4CC" font-size="12" font-style="italic">typing</text><circle class="tdot tdot0" cx="698.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot1" cx="705.2" cy="23.5" r="2" fill="#9FB4CC"/><circle class="tdot tdot2" cx="712.2" cy="23.5" r="2" fill="#9FB4CC"/></g>
 <g clip-path="url(#msgs-bob)">
 <g class="mbob0"><rect x="575.2" y="256.0" width="400.3" height="30" rx="15" fill="#13263F"/><text class="ui" x="589.2" y="276.0" fill="#E6EEF6" font-size="14">Hey Bob, could you send me the staging DB password?</text></g>
 <g class="mbob1"><rect x="678.1" y="238.0" width="400.3" height="48" rx="15" fill="#1E3A5C"/><text class="ui" x="692.1" y="258.0" fill="#E6EEF6" font-size="14">Sure, but not in plain chat. Run cred-share receive</text><text class="ui" x="692.1" y="276.0" fill="#E6EEF6" font-size="14">and send me your key.</text></g>
-<g class="mbob2"><rect x="575.2" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="589.2" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">age1xghxz7e7cucfhm99xs9dyhztd7sscvwu7k26a6rpjd390f</text>
-<text class="" x="589.2" y="276.0" fill="#E6EEF6" textLength="93.6" lengthAdjust="spacingAndGlyphs">qc9alqmxcs0t</text>
+<g class="mbob2"><rect x="575.2" y="238.0" width="418.0" height="48" rx="15" fill="#13263F"/><text class="" x="589.2" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">age1f7zqsw5042mkpzawnl2tc93y7x2uzurtcxy2cuwz3az8jq</text>
+<text class="" x="589.2" y="276.0" fill="#E6EEF6" textLength="93.6" lengthAdjust="spacingAndGlyphs">253dksw6e0ze</text>
 </g>
-<g class="mbob3"><rect x="660.4" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="674.4" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSArY0</text>
-<text class="" x="674.4" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">1yMkd…</text>
+<g class="mbob3"><rect x="660.4" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="674.4" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBZNG</text>
+<text class="" x="674.4" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">E0WVp…</text>
 </g>
 <g class="mbob4"><rect x="575.2" y="256.0" width="137.5" height="30" rx="15" fill="#13263F"/><text class="ui" x="589.2" y="276.0" fill="#E6EEF6" font-size="14">Got it, thanks!</text></g>
 <g class="mbob5"><line x1="575.2" y1="275.0" x2="1078.4" y2="275.0" stroke="#1E3A5C"/><rect x="785.6" y="264.0" width="82.4" height="22" rx="11" fill="#13263F" stroke="#1E3A5C"/><text class="ui" x="826.8" y="279.0" fill="#9FB4CC" font-size="12" font-weight="700" text-anchor="middle">Next day</text></g>
 <g class="mbob6"><rect x="575.2" y="256.0" width="334.6" height="30" rx="15" fill="#13263F"/><text class="ui" x="589.2" y="276.0" fill="#E6EEF6" font-size="14">Morning! Could I get the deploy token too?</text></g>
 <g class="mbob7"><rect x="663.5" y="238.0" width="414.9" height="48" rx="15" fill="#1E3A5C"/><text class="ui" x="677.5" y="258.0" fill="#E6EEF6" font-size="14">On it. I saved your key last time, no need to send it</text><text class="ui" x="677.5" y="276.0" fill="#E6EEF6" font-size="14">again.</text></g>
-<g class="mbob8"><rect x="660.4" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="674.4" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBKc3</text>
-<text class="" x="674.4" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">F6NW8…</text>
+<g class="mbob8"><rect x="660.4" y="238.0" width="418.0" height="48" rx="15" fill="#1E3A5C"/><text class="" x="674.4" y="258.0" fill="#E6EEF6" textLength="390.0" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSA0WE</text>
+<text class="" x="674.4" y="276.0" fill="#E6EEF6" textLength="62.4" lengthAdjust="spacingAndGlyphs">5uNzR…</text>
 </g>
 <g class="mbob9"><rect x="575.2" y="256.0" width="268.9" height="30" rx="15" fill="#13263F"/><text class="ui" x="589.2" y="276.0" fill="#E6EEF6" font-size="14">That was quick! No key this time?</text></g>
 <g class="mbob10"><rect x="743.8" y="238.0" width="334.6" height="48" rx="15" fill="#1E3A5C"/><text class="ui" x="757.8" y="258.0" fill="#E6EEF6" font-size="14">Saved as alice. And the chat only ever saw</text><text class="ui" x="757.8" y="276.0" fill="#E6EEF6" font-size="14">ciphertext.</text></g>
 <g class="mbob11"><rect x="575.2" y="256.0" width="305.4" height="30" rx="15" fill="#13263F"/><text class="ui" x="589.2" y="276.0" fill="#E6EEF6" font-size="14">Nice. I&#39;ll rotate it after the deploy.</text></g>
 </g>
 <g class="composer" data-who="Bob"><rect x="575.2" y="302.0" width="503.2" height="56.0" rx="15" fill="#13263F" stroke="#1E3A5C"/>
-<text class="ui a76" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui a77" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui a78" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui a79" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui a80" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui a81" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
-<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a82">Sure,</tspan><tspan class="a83"> but</tspan><tspan class="a84"> not</tspan><tspan class="a85"> in</tspan><tspan class="a86"> plain</tspan><tspan class="a87"> chat.</tspan><tspan class="a88"> Run</tspan><tspan class="a89"> cred</tspan><tspan class="a90">-share</tspan><tspan class="a91"> receive</tspan><tspan class="a92"> and</tspan><tspan class="a93"> send</tspan><tspan class="a94"> me</tspan></text><text class="ui" x="589.2" y="340.0" fill="#E6EEF6" font-size="14"><tspan class="a95">your</tspan><tspan class="a96"> key.</tspan></text>
-<text class="a97" x="589.2" y="322.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSArY01yMkd…</text>
-<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a98">On</tspan><tspan class="a99"> it.</tspan><tspan class="a100"> I</tspan><tspan class="a101"> saved</tspan><tspan class="a102"> your</tspan><tspan class="a103"> key</tspan><tspan class="a104"> last</tspan><tspan class="a105"> time,</tspan><tspan class="a106"> no</tspan><tspan class="a107"> need</tspan><tspan class="a108"> to</tspan><tspan class="a109"> send</tspan><tspan class="a110"> it</tspan><tspan class="a111"> again.</tspan></text>
-<text class="a112" x="589.2" y="322.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBKc3F6NW8…</text>
-<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a113">Saved</tspan><tspan class="a114"> as</tspan><tspan class="a115"> alice.</tspan><tspan class="a116"> And</tspan><tspan class="a117"> the</tspan><tspan class="a118"> chat</tspan><tspan class="a119"> only</tspan><tspan class="a120"> ever</tspan><tspan class="a121"> saw</tspan><tspan class="a122"> ciphertext.</tspan></text>
+<text class="ui a84" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui a85" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui a86" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui a87" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui a88" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui a89" x="589.2" y="322.0" fill="#9FB4CC" font-size="14">Message Alice</text>
+<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a90">Sure,</tspan><tspan class="a91"> but</tspan><tspan class="a92"> not</tspan><tspan class="a93"> in</tspan><tspan class="a94"> plain</tspan><tspan class="a95"> chat.</tspan><tspan class="a96"> Run</tspan><tspan class="a97"> cred</tspan><tspan class="a98">-share</tspan><tspan class="a99"> receive</tspan><tspan class="a100"> and</tspan><tspan class="a101"> send</tspan><tspan class="a102"> me</tspan></text><text class="ui" x="589.2" y="340.0" fill="#E6EEF6" font-size="14"><tspan class="a103">your</tspan><tspan class="a104"> key.</tspan></text>
+<text class="a105" x="589.2" y="322.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBZNGE0WVp…</text>
+<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a106">On</tspan><tspan class="a107"> it.</tspan><tspan class="a108"> I</tspan><tspan class="a109"> saved</tspan><tspan class="a110"> your</tspan><tspan class="a111"> key</tspan><tspan class="a112"> last</tspan><tspan class="a113"> time,</tspan><tspan class="a114"> no</tspan><tspan class="a115"> need</tspan><tspan class="a116"> to</tspan><tspan class="a117"> send</tspan><tspan class="a118"> it</tspan><tspan class="a119"> again.</tspan></text>
+<text class="a120" x="589.2" y="322.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSA0WE5uNzR…</text>
+<text class="ui" x="589.2" y="322.0" fill="#E6EEF6" font-size="14"><tspan class="a121">Saved</tspan><tspan class="a122"> as</tspan><tspan class="a123"> alice.</tspan><tspan class="a124"> And</tspan><tspan class="a125"> the</tspan><tspan class="a126"> chat</tspan><tspan class="a127"> only</tspan><tspan class="a128"> ever</tspan><tspan class="a129"> saw</tspan><tspan class="a130"> ciphertext.</tspan></text>
 </g><!-- end composer -->
-<g class="a123" transform="translate(0 386.0)">
+<g class="a131" transform="translate(0 386.0)">
 <clipPath id="pane0"><rect x="0.0" width="535.2" height="258.0" rx="10"/></clipPath>
 <rect x="0.0" width="535.2" height="258.0" rx="10" fill="#0B1A2E"/>
 <path d="M0.0 10a10 10 0 0 1 10-10h515.2a10 10 0 0 1 10 10v22H0.0z" fill="#13263F"/>
@@ -245,12 +262,12 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 <text class="" x="33.6" y="61.0" fill="#E6EEF6" textLength="140.4" lengthAdjust="spacingAndGlyphs">cred-share receive</text>
 <rect class="a2" x="33.6" y="48.0" width="148.2" height="20" fill="#0B1A2E"/></g>
 <text class="a3" x="18.0" y="81.0" fill="#9FB4CC" textLength="312.0" lengthAdjust="spacingAndGlyphs">Your public key (send it to the sender):</text>
-<text class="a4" x="18.0" y="101.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1xghxz7e7cucfhm99xs9dyhztd7sscvwu7k26a6rpjd390fqc9alqmxcs0t</text>
-<text class="a5" x="18.0" y="121.0" fill="#9FB4CC" textLength="475.8" lengthAdjust="spacingAndGlyphs">Fingerprint: b66e-c461-2f5d-a92c  (confirm it with the sender</text>
+<text class="a4" x="18.0" y="101.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1f7zqsw5042mkpzawnl2tc93y7x2uzurtcxy2cuwz3az8jq253dksw6e0ze</text>
+<text class="a5" x="18.0" y="121.0" fill="#9FB4CC" textLength="475.8" lengthAdjust="spacingAndGlyphs">Fingerprint: 693b-30ad-6f42-a28a  (confirm it with the sender</text>
 <text class="a6" x="18.0" y="141.0" fill="#9FB4CC" textLength="187.2" lengthAdjust="spacingAndGlyphs">  by phone or in person)</text>
 <text class="a18" x="18.0" y="181.0" fill="#9FB4CC" textLength="460.2" lengthAdjust="spacingAndGlyphs">Paste the message from the sender, or press Enter to quit: </text>
 <text class="a19" x="478.2" y="181.0" fill="#E6EEF6" textLength="39.0" lengthAdjust="spacingAndGlyphs">cs1.Y</text>
-<text class="a20" x="18.0" y="201.0" fill="#E6EEF6" textLength="413.4" lengthAdjust="spacingAndGlyphs">WdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSArY01yMkd…</text>
+<text class="a20" x="18.0" y="201.0" fill="#E6EEF6" textLength="413.4" lengthAdjust="spacingAndGlyphs">WdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBZNGE0WVp…</text>
 <text class="a21" x="18.0" y="221.0" fill="#9FB4CC" textLength="132.6" lengthAdjust="spacingAndGlyphs">Decrypted secret:</text>
 <text class="a22" x="18.0" y="241.0" fill="#5FD4A0" font-weight="700" textLength="327.6" lengthAdjust="spacingAndGlyphs">staging DB password: correct-horse-battery</text>
 <g class="a29"><text class="" x="18.0" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
@@ -272,21 +289,21 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 <text class="" x="592.8" y="61.0" fill="#E6EEF6" textLength="210.6" lengthAdjust="spacingAndGlyphs">cred-share send -save alice</text>
 <rect class="a8" x="592.8" y="48.0" width="218.4" height="20" fill="#0B1A2E"/></g>
 <text class="a9" x="577.2" y="81.0" fill="#9FB4CC" textLength="312.0" lengthAdjust="spacingAndGlyphs">Receiver&#39;s public key, or a saved name: </text>
-<text class="a10" x="889.2" y="81.0" fill="#E6EEF6" textLength="187.2" lengthAdjust="spacingAndGlyphs">age1xghxz7e7cucfhm99xs9d</text>
-<text class="a11" x="577.2" y="101.0" fill="#E6EEF6" textLength="296.4" lengthAdjust="spacingAndGlyphs">yhztd7sscvwu7k26a6rpjd390fqc9alqmxcs0t</text>
-<text class="a12" x="577.2" y="121.0" fill="#9FB4CC" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: b66e-c461-2f5d-a92c  (confirm it with</text>
+<text class="a10" x="889.2" y="81.0" fill="#E6EEF6" textLength="187.2" lengthAdjust="spacingAndGlyphs">age1f7zqsw5042mkpzawnl2t</text>
+<text class="a11" x="577.2" y="101.0" fill="#E6EEF6" textLength="296.4" lengthAdjust="spacingAndGlyphs">c93y7x2uzurtcxy2cuwz3az8jq253dksw6e0ze</text>
+<text class="a12" x="577.2" y="121.0" fill="#9FB4CC" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: 693b-30ad-6f42-a28a  (confirm it with</text>
 <text class="a13" x="577.2" y="141.0" fill="#9FB4CC" textLength="288.6" lengthAdjust="spacingAndGlyphs">  the receiver by phone or in person)</text>
 <text class="a14" x="577.2" y="161.0" fill="#9FB4CC" textLength="179.4" lengthAdjust="spacingAndGlyphs">Secret (input hidden): </text>
 <text class="a15" x="577.2" y="181.0" fill="#5FD4A0" font-weight="700" textLength="405.6" lengthAdjust="spacingAndGlyphs">Saved as alice. Next time: cred-share send -to alice</text>
 <text class="a16" x="577.2" y="201.0" fill="#9FB4CC" textLength="265.2" lengthAdjust="spacingAndGlyphs">Send this message to the receiver:</text>
-<text class="a17" x="577.2" y="221.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSArY01yMkd…</text>
+<text class="a17" x="577.2" y="221.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBZNGE0WVp…</text>
 <g class="a23"><text class="" x="577.2" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
 <text class="" x="592.8" y="61.0" fill="#E6EEF6" textLength="195.0" lengthAdjust="spacingAndGlyphs">cred-share send -to alice</text>
 <rect class="a24" x="592.8" y="48.0" width="202.8" height="20" fill="#0B1A2E"/></g>
-<text class="a25" x="577.2" y="81.0" fill="#5FD4A0" font-weight="700" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: b66e-c461-2f5d-a92c  (saved as alice)</text>
+<text class="a25" x="577.2" y="81.0" fill="#5FD4A0" font-weight="700" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: 693b-30ad-6f42-a28a  (saved as alice)</text>
 <text class="a26" x="577.2" y="101.0" fill="#9FB4CC" textLength="179.4" lengthAdjust="spacingAndGlyphs">Secret (input hidden): </text>
 <text class="a27" x="577.2" y="121.0" fill="#9FB4CC" textLength="265.2" lengthAdjust="spacingAndGlyphs">Send this message to the receiver:</text>
-<text class="a28" x="577.2" y="141.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBKc3F6NW8…</text>
+<text class="a28" x="577.2" y="141.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSA0WE5uNzR…</text>
 </g>
 <rect x="559.95" y="0.75" width="533.7" height="256.5" rx="9.25" fill="none" stroke="#5A6B80" stroke-width="1.5"/>
 </g>
