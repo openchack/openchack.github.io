@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 320" role="img" aria-label="The openchack logo with its name, measured. H is the mark's height. The name's font size is H divided by 1.4, so its lowercase letters are about 0.4 H tall. The gap between mark and name is 0.15 H. The mark's centre lines up with the middle of the lowercase letters. Keep 0.5 H clear on every side." font-family="system-ui, -apple-system, Segoe UI, sans-serif" style="color:var(--body-font-color);max-width:100%;height:auto">
+  <!-- H = 160. Mark box 80..214 x 80..240, name from x 238 (0.15 H after
+       the mark), font size 114.29 (H / 1.4), baseline 190 so the middle of
+       its x-height (about 60) is at y 160, the mark's centre. -->
+
+  <!-- clear space, 0.5 H on every side -->
+  <rect x="1" y="1" width="894" height="318" rx="6" fill="none" stroke-dasharray="6 6" style="stroke:var(--gray-500)"/>
+  <text x="80" y="290" font-size="15" style="fill:var(--gray-500)">clear space: 0.5 H on every side</text>
+
+  <!-- x-height band and the shared centre line -->
+  <g stroke-width="1" style="stroke:var(--gray-500)">
+    <line x1="238" y1="130" x2="836" y2="130" stroke-dasharray="3 4"/>
+    <line x1="238" y1="190" x2="836" y2="190" stroke-dasharray="3 4"/>
+    <line x1="60" y1="160" x2="836" y2="160" stroke-dasharray="10 5"/>
+  </g>
+  <text x="842" y="135" font-size="15" style="fill:var(--gray-500)">0.4 H</text>
+  <text x="842" y="165" font-size="15" style="fill:var(--gray-500)">centre</text>
+
+  <!-- the mark -->
+  <g transform="translate(80 80) scale(0.4651) translate(-112 -112)">
+    <path d="M150 180 Q138 300 140 380 Q142 436 200 438 L312 438 Q370 436 372 380 Q374 300 362 180 Z" fill="#A9773F"/>
+    <path d="M164 404 Q256 418 348 404" fill="none" stroke="#D8A866" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/>
+    <rect x="134" y="136" width="244" height="70" rx="35" fill="#D8A866"/>
+    <ellipse cx="256" cy="150" rx="96" ry="18" fill="#13263F"/>
+  </g>
+
+  <!-- the name -->
+  <text x="238" y="190" font-size="114.29" font-weight="700" fill="currentColor">open<tspan style="fill:var(--color-link)">chack</tspan></text>
+
+  <!-- H: the mark's height -->
+  <g stroke-width="1.5" style="stroke:var(--gray-500)">
+    <line x1="48" y1="80" x2="48" y2="240"/>
+    <line x1="42" y1="80" x2="54" y2="80"/>
+    <line x1="42" y1="240" x2="54" y2="240"/>
+  </g>
+  <text x="30" y="166" font-size="17" font-weight="700" text-anchor="middle" style="fill:var(--gray-500)">H</text>
+
+  <!-- gap: 0.15 H -->
+  <g stroke-width="1.5" style="stroke:var(--gray-500)">
+    <line x1="214" y1="44" x2="214" y2="72"/>
+    <line x1="238" y1="44" x2="238" y2="72"/>
+    <line x1="214" y1="58" x2="238" y2="58"/>
+  </g>
+  <text x="246" y="63" font-size="15" style="fill:var(--gray-500)">0.15 H</text>
+</svg>

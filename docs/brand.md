@@ -57,6 +57,31 @@ Downloads:
 - [Avatar, the mark on Ink (SVG)](/brand/cred-share/cred-share-avatar.svg) · [PNG, 512px](/brand/cred-share/cred-share-avatar.png)
 - [Favicon (SVG, follows the browser's light or dark mode)](/brand/cred-share/cred-share-favicon.svg) · [PNG, 64px](/brand/cred-share/cred-share-favicon.png)
 
+## Logo with name
+
+Wherever a mark stands next to its name (the sites' top bars, "by openchack", project page titles, logo files, social cards), they follow the same measurements. **H** is the height of the mark's box.
+
+{{< diagram src="diagrams/logo-with-name.svg" caption="The openchack logo with its name, measured. xscan and cred-share use the same measurements." >}}
+```text
+[mark, height H] <0.15 H> openchack
+- name font size: H ÷ 1.4 (lowercase letters about 0.4 H tall)
+- the mark's centre is on the middle of the lowercase letters
+- 0.5 H clear on every side
+```
+{{< /diagram >}}
+
+- **Order:** mark first, then the name, on one line. Never the name first, and never stacked.
+- **Size:** the name's font size is H ÷ 1.4, so its lowercase letters are about 0.4 H tall. A drawn name, such as xscan's, has lowercase letters 0.4 H tall.
+- **Gap:** 0.15 H between the mark's box and the first letter, at every size. In CSS, `calc(var(--logo-height) * 0.15)`.
+- **Vertical alignment:** the mark's centre lines up with the middle of the name's lowercase letters, halfway between baseline and x-height. It doesn't line up with the middle of the text box, which sits higher. In CSS, trim the name to its letters with `text-box: trim-both ex alphabetic` and centre both with `align-items: center`.
+- **Clear space:** keep 0.5 H free on every side. No other text or edge comes closer.
+- **Smallest size:** H at least 16 px on screen. Below that, use the mark alone, as favicons do.
+- **The name's colours:** as each brand's section says. For example, openchack has "open" in the text colour and "chack" in the accent.
+- **Links:** the logo with its name links to that project's home page: [openchack.com](https://openchack.com/) for openchack, [xscan.openchack.com](https://xscan.openchack.com/) for xscan, and [openchack.com/projects/cred-share](/projects/cred-share/) for cred-share. "by openchack" links to openchack.com. The one exception is on the home page itself, where the logo and name don't link to the page you're already on.
+- **Don't** stretch, rotate or outline the mark or name, add shadows or gradients, recolour them outside the tokens, change the gap, or put the name in another typeface than the system font, or than its drawing.
+
+The docs theme applies these rules to the top bar and "by openchack", and this site applies them to project page titles. Check anything new against them, in light and dark.
+
 ## Colours
 
 ### Neutrals, shared by every brand

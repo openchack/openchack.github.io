@@ -3,15 +3,19 @@
   title (level 1) on a page with a `brand` block in its front matter: that
   shows the project's mark, then its name in its accent colour (the text
   colour, for a brand without an accent). The mark has a light and a dark
-  version, and the one for the current theme shows. The space between mark
-  and name is 0.15 of the mark's height, the brand spacing the docs theme
-  uses for logos. The Markdown copy of the page keeps a plain "# name".
+  version, and the one for the current theme shows. Mark and name follow
+  the logo-with-name rules on the brand page (docs/brand.md): the mark is
+  1.4 times the name's font size, 0.15 of its height from the name, and
+  centred on the middle of the name's lowercase letters. With `home`, the
+  project's home page elsewhere, the pair links there. The Markdown copy of
+  the page keeps a plain "# name".
 
     brand:
       markLight: https://xscan.openchack.com/images/xscan-mark.svg
       markDark: https://xscan.openchack.com/images/xscan-mark-dark.svg
       accent: "#0F7B6C"
       accentDark: "#35D0BA"
+      home: https://xscan.openchack.com/
 */ -}}
 {{- $brand := .Page.Params.brand -}}
 {{- if and (eq .Level 1) $brand -}}
@@ -22,7 +26,11 @@
 {{- with $brand.accent }}{{ $style = printf "--product-accent:%s;" . }}{{ end -}}
 {{- with $brand.accentDark }}{{ $style = printf "%s--product-accent-dark:%s;" $style . }}{{ end -}}
 <style>
-.product-title{display:flex;align-items:center;--mark-height:1.1em}
+.product-title{display:flex;align-items:center;--mark-height:1.4em}
+.product-title a{display:flex;flex:none;gap:0;align-items:center;color:inherit;text-decoration:none}
+.product-title a:hover .name{text-decoration:underline}
+.product-title .name{text-box:trim-both ex alphabetic}
+@supports not (text-box:trim-both ex alphabetic){.product-title .name{position:relative;top:-.1em}}
 .product-title img{display:block;height:var(--mark-height);width:auto;margin-inline-end:calc(var(--mark-height) * .15)}
 .product-title .mark-dark,html[data-theme="dark"] .product-title .mark-light{display:none}
 html[data-theme="dark"] .product-title .mark-dark{display:block}
@@ -30,9 +38,11 @@ html[data-theme="dark"] .product-title .mark-dark{display:block}
 html[data-theme="dark"] .product-title .name{color:var(--product-accent-dark,var(--product-accent,inherit))}
 </style>
 <h1 id="{{ .Anchor }}" class="product-title"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{- with $brand.home }}<a href="{{ . }}">{{ end }}
   <img class="mark-light" src="{{ $light }}" alt="">
   <img class="mark-dark" src="{{ $dark }}" alt="">
   <span class="name">{{ .Text }}</span>
+  {{- with $brand.home }}</a>{{ end }}
 </h1>
 {{- else -}}
 <h{{ .Level }} id="{{ .Anchor }}" {{- with .Attributes.class -}}class="{{ . }}"{{- end -}}>
