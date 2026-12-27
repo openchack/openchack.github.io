@@ -29,6 +29,8 @@ Thakku asks Makku for a password. The first time, Thakku sends a public key and 
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
 - **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
 - **Saved contacts:** `-save thakku` keeps the receiver's key, so next time `cred-share send -to thakku` is enough and they don't send their key again. A saved name never switches to a different key.
+- **Templates:** `cred-share send -template db` asks for a database login's fields one by one (DB URL, host, port, database, username, password) and sends them labelled. There are also `userpass`, `api`, `aws`, `oauth` and `ssh`, and every field is optional.
+- **One-time keys:** `cred-share receive --once` makes a key that opens one message and is then deleted, so a message left in a chat can't be opened later.
 
 ## Install
 
@@ -79,6 +81,25 @@ go install github.com/openchack/cred-share/v2@latest
 Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest), and update it later with `cred-share update`. Already on 1.x? Upgrade the same way you installed. Version 2 can't read 1.x keys or messages, so both of you need it.
 
 Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share). What's planned and in progress: [cred-share kanban](https://github.com/orgs/openchack/projects/3).
+
+## With AI agents
+
+An AI coding agent reads the output of every command it runs, and that output goes into the model's context, the transcript and the provider's logs. cred-share can hand a secret to an agent, or take one from it, without the secret ever being in that output:
+
+```sh
+# A one-time key to give the sender
+cred-share receive --once
+# The secret goes to a file, not the output
+cred-share receive -o db-password.txt cs1.…
+# Or straight into a command's environment
+cred-share run --env DB_PASSWORD cs1.… -- ./migrate
+# Send a secret the agent made, without seeing it
+cred-share send -to thakku -file token.txt
+```
+
+With output to a pipe, as an agent reads it, `receive` won't print a text secret unless you add `--print`. For agents that use MCP, `cred-share mcp` offers the same as tools that never return a secret (`claude mcp add cred-share -- cred-share mcp`).
+
+The chat, the transcript and the logs only ever hold public keys and encrypted messages. But anything on the agent's computer that can read `~/.cred-share`, or the saved file, can read the secret, the agent included. Copy the [instructions for your agent](https://github.com/openchack/cred-share/blob/main/docs/agent-instructions.md) into your project's `AGENTS.md` or `CLAUDE.md` so it keeps away.
 
 ## Good to know
 
