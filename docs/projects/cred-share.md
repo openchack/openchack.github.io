@@ -76,7 +76,7 @@ go install github.com/openchack/cred-share/v2@latest
 {{% /tab %}}
 {{< /tabs >}}
 
-Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest). Already on 1.x? Upgrade the same way you installed. Version 2 can't read 1.x keys or messages, so both of you need it.
+Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest), and update it later with `cred-share update`. Already on 1.x? Upgrade the same way you installed. Version 2 can't read 1.x keys or messages, so both of you need it.
 
 Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share). What's planned and in progress: [cred-share kanban](https://github.com/orgs/openchack/projects/3).
 
@@ -86,3 +86,4 @@ Source and usage: [github.com/openchack/cred-share](https://github.com/openchack
 - The secret is only as safe as the two computers at either end. Anyone with access to the receiver's computer can read the saved file or the screen.
 - Someone with access to the chat could swap in their own key. If that matters, compare the fingerprint on a call.
 - Rotate the secret after sharing it, if you can.
+- Once a week, cred-share asks GitHub for the latest version when you run it in a terminal, and tells you if there's a newer one. Nothing about you or your secrets is sent. Set `CRED_SHARE_NO_UPDATE_CHECK=1` to turn it off.
