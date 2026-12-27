@@ -16,6 +16,10 @@
       accent: "#0F7B6C"
       accentDark: "#35D0BA"
       home: https://xscan.openchack.com/
+      # Optional: where the name's middle meets the mark, as a fraction of
+      # its height from the top (default 0.5, the centre). cred-share's is
+      # 0.411, its dots.
+      nameAt: 0.411
 */ -}}
 {{- $brand := .Page.Params.brand -}}
 {{- if and (eq .Level 1) $brand -}}
@@ -25,12 +29,13 @@
 {{- $style := "" -}}
 {{- with $brand.accent }}{{ $style = printf "--product-accent:%s;" . }}{{ end -}}
 {{- with $brand.accentDark }}{{ $style = printf "%s--product-accent-dark:%s;" $style . }}{{ end -}}
+{{- with $brand.nameAt }}{{ $style = printf "%s--name-shift:%.3f;" $style (sub . 0.5) }}{{ end -}}
 <style>
 .product-title{display:flex;align-items:center;--mark-height:1.4em}
 .product-title a{display:flex;flex:none;gap:0;align-items:center;color:inherit;text-decoration:none}
 .product-title a:hover .name{text-decoration:underline}
-.product-title .name{text-box:trim-both ex alphabetic}
-@supports not (text-box:trim-both ex alphabetic){.product-title .name{position:relative;top:-.1em}}
+.product-title .name{text-box:trim-both ex alphabetic;position:relative;top:calc(var(--mark-height) * var(--name-shift,0))}
+@supports not (text-box:trim-both ex alphabetic){.product-title .name{top:calc(var(--mark-height) * var(--name-shift,0) - .1em)}}
 .product-title img{display:block;height:var(--mark-height);width:auto;margin-inline-end:calc(var(--mark-height) * .15)}
 .product-title .mark-dark,html[data-theme="dark"] .product-title .mark-light{display:none}
 html[data-theme="dark"] .product-title .mark-dark{display:block}

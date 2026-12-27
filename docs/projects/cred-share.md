@@ -7,6 +7,8 @@ weight: 2
 brand:
   markLight: /brand/cred-share/cred-share-mark.svg
   markDark: /brand/cred-share/cred-share-mark-dark.svg
+  # The name centres on the bubble's dots, 0.411 of its height down.
+  nameAt: 0.411
 ---
 
 # cred-share

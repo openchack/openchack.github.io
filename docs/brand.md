@@ -92,13 +92,13 @@ Downloads:
 ```text
 [bubble, height H] <0.15 H> cred-share
 - name in the text colour, system font, bold; no accent
-- name font size H ÷ 1.4; the centre of the bubble's box, tail included, on the middle of the lowercase letters
+- name font size H ÷ 1.4; the dots on the middle of the lowercase letters (the name 0.089 H above the box's centre)
 - 0.5 H clear on every side
 ```
 {{< /diagram >}}
 
 - The name is set in the system font, bold, in the text colour, since cred-share has no accent. Keep the hyphen.
-- H is the height of the whole bubble, tail included, so the bubble itself sits a little above the letters' middle. That's intended.
+- **Vertical alignment:** the middle of the name's lowercase letters lines up with the dots, not with the centre of the mark's box. H is the whole bubble, tail included, and the tail pulls the box's centre down, so the name sits 0.089 H above it: the dots are 0.411 H from the top of the box. In CSS, after centring, `top: calc(var(--mark-height) * -0.089)` on the name.
 - It links to [openchack.com/projects/cred-share](/projects/cred-share/), cred-share's home page.
 
 ## Colours
@@ -147,7 +147,7 @@ Wherever a mark stands next to its name, such as the sites' top bars, "by opench
 - **Order:** mark first, then the name, on one line. Never the name first, and never stacked.
 - **Size:** the name's font size is H ÷ 1.4, so its lowercase letters are about 0.4 H tall. A drawn name, such as xscan's, has lowercase letters 0.4 H tall.
 - **Gap:** 0.15 H between the mark's box and the first letter, at every size. In CSS, `calc(var(--logo-height) * 0.15)`.
-- **Vertical alignment:** the mark's centre lines up with the middle of the name's lowercase letters, halfway between baseline and x-height. It doesn't line up with the middle of the text box, which sits higher. In CSS, trim the name to its letters with `text-box: trim-both ex alphabetic` and centre both with `align-items: center`.
+- **Vertical alignment:** the mark's centre lines up with the middle of the name's lowercase letters, halfway between baseline and x-height. cred-share is the exception: its name centres on the dots in the bubble, as its section says. It doesn't line up with the middle of the text box, which sits higher. In CSS, trim the name to its letters with `text-box: trim-both ex alphabetic` and centre both with `align-items: center`.
 - **Clear space:** keep 0.5 H free on every side. No other text or edge comes closer.
 - **Smallest size:** H at least 16 px on screen. Below that, use the mark alone, as favicons do.
 - **Links:** the logo with its name links to that project's home page, as each brand's section says. "by openchack" links to openchack.com. The one exception is on the home page itself, where the logo and name don't link to the page you're already on.
