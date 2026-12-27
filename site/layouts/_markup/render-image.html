@@ -1,0 +1,16 @@
+{{- /*
+  Images, as hugo-book draws them, except that an image under site/assets/
+  (such as /images/cred-share-demo.svg) is served at a fingerprinted URL.
+  When the file changes, so does its URL, so no browser or CDN keeps
+  showing the old one.
+*/ -}}
+{{- $destination := .Destination -}}
+{{- with resources.Get (strings.TrimPrefix "/" .Destination) -}}
+  {{- $destination = (. | fingerprint).RelPermalink -}}
+{{- else -}}
+  {{- if .Page.Site.Params.BookPortableLinks -}}
+    {{- $destination = partial "docs/links/portable-image" . -}}
+  {{- end -}}
+{{- end -}}
+<img src="{{ $destination | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}/>
+{{- /**/ -}}
