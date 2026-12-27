@@ -20,6 +20,7 @@ Write the name as one word, **openchack**, with "open" in the text colour and "c
 
 Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.github.io/tree/main/brand)):
 
+- Logo with name: [for light backgrounds (SVG)](/brand/openchack-logo.svg) · [for dark backgrounds (SVG)](/brand/openchack-logo-dark.svg)
 - [Sack (SVG)](/brand/openchack-mark.svg)
 - [Avatar, the sack on Ink (SVG)](/brand/openchack-avatar.svg) · [PNG, 512px](/brand/openchack-avatar.png)
 - [Favicon (SVG)](/brand/openchack-favicon.svg) · [PNG, 64px](/brand/openchack-favicon.png)
@@ -37,6 +38,7 @@ Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.git
 {{< /diagram >}}
 
 - The name is set in Inter Bold: "open" in the text colour, "chack" in Jute.
+- Where CSS can't place the name, such as a README or a GitHub profile, use the [logo files](/brand/openchack-logo.svg): sack and name together, the name outlined in Inter Bold, already measured.
 - It links to [openchack.com](https://openchack.com/), as the top bar here and "by openchack" on project sites do.
 
 ## xscan
