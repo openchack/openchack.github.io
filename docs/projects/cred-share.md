@@ -31,6 +31,7 @@ Thakku asks Makku for a password. The first time, Thakku sends a public key and 
 - **Saved contacts:** `-save thakku` keeps the receiver's key, so next time `cred-share send -to thakku` is enough and they don't send their key again. A saved name never switches to a different key.
 - **Templates:** `cred-share send -template db` asks for a database login's fields one by one (DB URL, host, port, database, username, password) and sends them labelled. There are also `userpass`, `api`, `aws`, `oauth` and `ssh`, and every field is optional.
 - **One-time keys:** `cred-share receive --once` makes a key that opens one message and is then deleted, so a message left in a chat can't be opened later.
+- **Post-quantum keys, if you want them:** `cred-share keygen --pq` (or `receive --once --pq`) uses age's hybrid ML-KEM-768 + X25519 key, so a chat log kept for years stays closed even to a future quantum computer. The public key is 1,959 characters; a chat that wraps it is fine.
 
 ## Install
 
