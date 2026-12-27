@@ -21,13 +21,12 @@ brand:
 
 **A safer way to share a secret over chat or email.** It's not a secrets manager or a vault. But when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email, it beats pasting the secret straight in: the chat only ever holds a public key and an encrypted message. There is no server and no account.
 
-Thakku asks Makku for a password. The first time, Thakku sends a public key and Makku saves it. The next day only the encrypted message crosses the chat.
+Thakku asks Makku for a password. The first time, Thakku sends a public key and Makku saves it. The next day Thakku asks for a file, and only the encrypted message crosses the chat.
 
-![Two screens side by side, Thakku's and Makku's, each a chat with the other person above a terminal. Thakku asks Makku for the staging DB password, and Makku asks Thakku to run cred-share receive. Thakku runs it and sends the public key; Makku runs cred-share send -save thakku and sends back the encrypted message, which Thakku decrypts in the terminal. The next day Makku runs cred-share send -to thakku, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
+![A chat between Thakku and Makku above their two terminals. Thakku asks Makku for the staging DB password, and Makku suggests cred-share. Thakku runs cred-share receive and posts the public key in the chat; Makku runs cred-share send -save thakku, types the password, and posts the encrypted message, which Thakku pastes into the waiting terminal to see the password. The next day Thakku asks for the orders service's staging .env file: Makku runs cred-share send -to thakku -file, with no key to ask for since it was saved, and Thakku saves the file with cred-share receive. Only a public key and encrypted messages ever cross the chat.](/images/cred-share-demo.svg)
 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
-- **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
 - **Saved contacts:** `-save thakku` keeps the receiver's key, so next time `cred-share send -to thakku` is enough and they don't send their key again. A saved name never switches to a different key.
 - **Templates:** `cred-share send -template db` asks for a database login's fields one by one (DB URL, host, port, database, username, password) and sends them labelled. There are also `userpass`, `api`, `aws`, `oauth` and `ssh`, and every field is optional.
 - **One-time keys:** `cred-share receive --once` makes a key that opens one message and is then deleted, so a message left in a chat can't be opened later.
@@ -106,6 +105,6 @@ The chat, the transcript and the logs only ever hold public keys and encrypted m
 
 - For secrets you keep or share often, use your team's secrets manager or password manager (Vault, 1Password, Bitwarden) if you have one. cred-share is for a one-off handover.
 - The secret is only as safe as the two computers at either end. Anyone with access to the receiver's computer can read the saved file or the screen.
-- Someone with access to the chat could swap in their own key. If that matters, compare the fingerprint on a call.
+- Someone with access to the chat could swap in their own key. Fingerprints are opt-in: if that matters, add `--fingerprint` to `receive` and `send`, and compare the fingerprints on a call.
 - Rotate the secret after sharing it, if you can.
 - Once a week, cred-share asks GitHub for the latest version when you run it in a terminal, and tells you if there's a newer one. Nothing about you or your secrets is sent. Set `CRED_SHARE_NO_UPDATE_CHECK=1` to turn it off.
