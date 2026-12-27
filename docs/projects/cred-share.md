@@ -28,6 +28,7 @@ Thakku asks Makku for a password. The first time, Thakku sends a public key and 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
 - **Saved contacts:** `-save thakku` keeps the receiver's key, so next time `cred-share send -to thakku` is enough and they don't send their key again. A saved name never switches to a different key.
+- **GitHub and GitLab keys:** `cred-share send -to gh:thakku` encrypts to the SSH keys Thakku already publishes on GitHub (`gl:thakku` for GitLab), so they don't have to send a key first. If those keys change later, cred-share warns you and asks first.
 - **Templates:** `cred-share send -template db` asks for a database login's fields one by one (DB URL, host, port, database, username, password) and sends them labelled. There are also `userpass`, `api`, `aws`, `oauth` and `ssh`, and every field is optional.
 - **One-time keys:** `cred-share receive --once` makes a key that opens one message and is then deleted, so a message left in a chat can't be opened later.
 - **Post-quantum keys, if you want them:** `cred-share keygen --pq` (or `receive --once --pq`) uses age's hybrid ML-KEM-768 + X25519 key, so a chat log kept for years stays closed even to a future quantum computer. The public key is 1,959 characters; a chat that wraps it is fine.
@@ -81,6 +82,20 @@ go install github.com/openchack/cred-share/v2@latest
 Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest), and update it later with `cred-share update`. Already on 1.x? Upgrade the same way you installed. Version 2 can't read 1.x keys or messages, so both of you need it.
 
 Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share). What's planned and in progress: [cred-share kanban](https://github.com/orgs/openchack/projects/3).
+
+## Send to GitHub or GitLab keys
+
+GitHub and GitLab publish each user's SSH public keys, and cred-share can encrypt to them:
+
+```sh
+cred-share send -to gh:thakku                   # https://github.com/thakku.keys
+cred-share send -to gl:thakku@git.example.com   # a self-hosted GitLab
+cred-share send -to gh:thakku -save thakku      # and save the keys as thakku
+```
+
+The receiver runs `cred-share receive` as usual: it tries `~/.ssh/id_ed25519` and `~/.ssh/id_rsa`, and asks for the passphrase if the key has one. `ssh-ed25519` and `ssh-rsa` keys work; hardware (`sk-`) and ECDSA keys don't.
+
+`gh` and `gl` are key stores set in `~/.cred-share/config`. Point them at your own GitHub Enterprise or GitLab, add stores and aliases, or choose a default store for a bare name like `-to thakku`. `cred-share config` prints the settings in use, and `cred-share config init` writes the defaults to edit. The default store is `local`, your saved contacts, so a typo in a name never encrypts to a stranger's keys.
 
 ## With AI agents
 
