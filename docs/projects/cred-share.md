@@ -48,7 +48,7 @@ Alice asks Bob for a password. The first time, she sends him her public key and 
 With [Homebrew](https://brew.sh) on macOS or Linux:
 
 ```sh
-brew install openchack/cred-share/cred-share
+brew install openchack/tap/cred-share
 ```
 
 Already on 1.x? Run `brew upgrade cred-share`. Version 2 can't read 1.x keys or messages, so both of you need it.
