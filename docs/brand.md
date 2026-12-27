@@ -36,7 +36,7 @@ Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.git
 ```
 {{< /diagram >}}
 
-- The name is set in the system font, bold: "open" in the text colour, "chack" in Jute.
+- The name is set in Inter Bold: "open" in the text colour, "chack" in Jute.
 - It links to [openchack.com](https://openchack.com/), as the top bar here and "by openchack" on project sites do.
 
 ## xscan
@@ -91,13 +91,13 @@ Downloads:
 {{< diagram src="diagrams/logo-with-name-cred-share.svg" caption="The cred-share logo with its name, measured by the [logo-with-name rules](#logo-with-name)." >}}
 ```text
 [bubble, height H] <0.15 H> cred-share
-- name in the text colour, system font, bold; no accent
+- name in the text colour, Inter Bold; no accent
 - name font size H ÷ 1.4; the dots on the middle of the lowercase letters (the name 0.089 H above the box's centre)
 - 0.5 H clear on every side
 ```
 {{< /diagram >}}
 
-- The name is set in the system font, bold, in the text colour, since cred-share has no accent. Keep the hyphen.
+- The name is set in Inter Bold, in the text colour, since cred-share has no accent. Keep the hyphen.
 - **Vertical alignment:** the middle of the name's lowercase letters lines up with the dots, not with the centre of the mark's box. H is the whole bubble, tail included, and the tail pulls the box's centre down, so the name sits 0.089 H above it: the dots are 0.411 H from the top of the box. In CSS, after centring, `top: calc(var(--mark-height) * -0.089)` on the name.
 - It links to [openchack.com/projects/cred-share](/projects/cred-share/), cred-share's home page.
 
@@ -130,19 +130,19 @@ Downloads:
 
 ## Fonts
 
-openchack uses the fonts already on the reader's device, and no web fonts. Pages load nothing extra, nothing is fetched from a font service, and text looks native on every system.
+openchack has two fonts, the same everywhere: **Inter** for text and names, and **JetBrains Mono** for code. Both are free and open source, under the [SIL Open Font License 1.1](https://openfontlicense.org/). The sites serve them from their own domain, so no font service is contacted.
 
-| Use | Font stack | Weights |
+| Font | Used for | Weights |
 |---|---|---|
-| Text, headings and names next to a mark | `system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif` (San Francisco on Apple devices, Segoe UI on Windows, Roboto on Android) | Regular (400) for text. Bold (700) for the names of openchack and cred-share next to their marks, and for emphasis |
-| Code, commands and terminal output | `ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace` | Regular (400) |
-| Images made outside a browser, such as social cards | `"Helvetica Neue", Helvetica, Arial, sans-serif` | Bold (700) for the headline, regular (400) for the rest |
+| [Inter](https://rsms.me/inter/) 4.1 | Text, headings, the names of openchack and cred-share next to their marks, diagrams, social cards | Regular (400) for text. Bold (700) for the names next to marks, headlines and emphasis |
+| [JetBrains Mono](https://www.jetbrains.com/lp/mono/) 2.304 | Code, commands and terminal output | Regular (400). Bold (700) only where a code block already marks emphasis |
 
 - **xscan's name is drawn, not set in a font.** Use its logo files rather than typing "xscan" next to the mark.
 - **Lower case** for every project name, including at the start of a sentence: openchack, xscan, cred-share.
-- **Don't** add a web font, a display or script face, or a light weight (under 400) for text. Diagrams on these pages use the system font too, so they match the page around them.
+- **Images made outside a browser**, such as social cards, use Inter too. Install it from its site, or point the image's `@font-face` at a site's copy.
+- **Don't** use another typeface, the reader's system font, a light weight (under 400) or italics for emphasis.
 
-The docs theme sets these stacks, through hugo-book, for every site.
+The docs theme serves both fonts to every site, with their licences, at `/fonts/`. If a font file can't load, the browser falls back to its system font until it does. That's only a fallback, not part of the brand.
 
 ## Rules
 
@@ -167,6 +167,6 @@ Wherever a mark stands next to its name, such as the sites' top bars, "by opench
 - **Clear space:** keep 0.5 H free on every side. No other text or edge comes closer.
 - **Smallest size:** H at least 16 px on screen. Below that, use the mark alone, as favicons do.
 - **Links:** the logo with its name links to that project's home page, as each brand's section says. "by openchack" links to openchack.com. The one exception is on the home page itself, where the logo and name don't link to the page you're already on.
-- **Don't** stretch, rotate or outline the mark or name, add shadows or gradients, recolour them outside the tokens, change the gap, or set the name in a typeface other than the system font (or, for xscan, its drawing).
+- **Don't** stretch, rotate or outline the mark or name, add shadows or gradients, recolour them outside the tokens, change the gap, or set the name in a typeface other than Inter (or, for xscan, its drawing).
 
 The docs theme applies these rules to the top bar and "by openchack", and this site applies them to project page titles. Check anything new against them, in light and dark.

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-label="The receiver sends their public key to the sender over chat or email. The sender encrypts the secret to that key and sends back a message only the receiver can open." font-family="system-ui, -apple-system, Segoe UI, sans-serif" style="color:var(--body-font-color);max-width:100%;height:auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-label="The receiver sends their public key to the sender over chat or email. The sender encrypts the secret to that key and sends back a message only the receiver can open." font-family="Inter, system-ui, sans-serif" style="color:var(--body-font-color);max-width:100%;height:auto">
   <defs>
     <marker id="cs-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
@@ -16,7 +16,7 @@
   <text x="40" y="96" font-size="12" style="fill:var(--gray-500)">1</text>
   <g data-copy="cred-share receive" tabindex="0" role="button" aria-label="Copy cred-share receive" style="cursor:pointer">
     <rect x="52" y="81" width="170" height="21" rx="4" fill="transparent"/>
-    <text x="56" y="96" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share receive</text>
+    <text x="56" y="96" font-size="13" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cred-share receive</text>
     <g data-copy-icon="" transform="translate(204 85)" fill="none" stroke="currentColor" stroke-width="1.2" style="stroke:var(--gray-500)">
       <rect x="3" y="0" width="8" height="10" rx="1.5"/>
       <rect x="0" y="3" width="8" height="10" rx="1.5" style="fill:var(--gray-100)"/>
@@ -41,7 +41,7 @@
   <text x="510" y="160" font-size="12" style="fill:var(--gray-500)">2</text>
   <g data-copy="cred-share send" tabindex="0" role="button" aria-label="Copy cred-share send" style="cursor:pointer">
     <rect x="522" y="145" width="147" height="21" rx="4" fill="transparent"/>
-    <text x="526" y="160" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cred-share send</text>
+    <text x="526" y="160" font-size="13" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cred-share send</text>
     <g data-copy-icon="" transform="translate(651 149)" fill="none" stroke="currentColor" stroke-width="1.2" style="stroke:var(--gray-500)">
       <rect x="3" y="0" width="8" height="10" rx="1.5"/>
       <rect x="0" y="3" width="8" height="10" rx="1.5" style="fill:var(--gray-100)"/>
@@ -54,13 +54,13 @@
   <!-- 1: public key, receiver to sender -->
   <line x1="240" y1="128" x2="520" y2="128" stroke="currentColor" stroke-width="1.6" marker-end="url(#cs-arrow)"/>
   <rect x="318" y="114" width="124" height="28" rx="14" style="fill:var(--body-background);stroke:currentColor" stroke-width="1.2"/>
-  <text x="380" y="133" text-anchor="middle" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">age1qz…</text>
+  <text x="380" y="133" text-anchor="middle" font-size="13" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">age1qz…</text>
   <text x="380" y="160" text-anchor="middle" font-size="12" style="fill:var(--gray-500)">public key</text>
 
   <!-- 2: encrypted message, sender to receiver -->
   <line x1="520" y1="216" x2="240" y2="216" stroke="currentColor" stroke-width="1.6" marker-end="url(#cs-arrow)"/>
   <rect x="318" y="202" width="124" height="28" rx="14" style="fill:var(--body-background);stroke:currentColor" stroke-width="1.2"/>
-  <text x="380" y="221" text-anchor="middle" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="currentColor">cs1.YWdl…</text>
+  <text x="380" y="221" text-anchor="middle" font-size="13" font-family="JetBrains Mono, ui-monospace, monospace" fill="currentColor">cs1.YWdl…</text>
   <text x="380" y="248" text-anchor="middle" font-size="12" style="fill:var(--gray-500)">encrypted message</text>
   <text x="380" y="264" text-anchor="middle" font-size="12" style="fill:var(--gray-500)">only the receiver can open</text>
 

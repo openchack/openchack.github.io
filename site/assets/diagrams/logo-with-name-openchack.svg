@@ -1,20 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 320" role="img" aria-label="The openchack logo with its name, measured. H is the mark's height. The name, “open” in the text colour and “chack” in Jute, has a font size of H divided by 1.4, so its lowercase letters are about 0.4 H tall. The gap between mark and name is 0.15 H. The mark's centre lines up with the middle of the lowercase letters. Keep 0.5 H clear on every side." font-family="system-ui, -apple-system, Segoe UI, sans-serif" style="color:var(--body-font-color);max-width:100%;height:auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 938 320" role="img" aria-label="The openchack logo with its name, measured. H is the mark's height. The name, “open” in the text colour and “chack” in Jute, has a font size of H divided by 1.4, so its lowercase letters are about 0.4 H tall. The gap between mark and name is 0.15 H. The mark's centre lines up with the middle of the lowercase letters. Keep 0.5 H clear on every side." font-family="Inter, system-ui, sans-serif" style="color:var(--body-font-color);max-width:100%;height:auto">
   <!-- H = 160. Mark box 80..214 x 80..240, name from x 238 (0.15 H after
-       the mark), font size 114.29 (H / 1.4), baseline 190 so the middle of
-       its x-height (about 60) is at y 160, the mark's centre. -->
+       the mark), font size 114.29 (H / 1.4), baseline 191.2 so the middle of its x-height (Inter: 62.4) is at y 160, the mark's centre. -->
 
   <!-- clear space, 0.5 H on every side -->
-  <rect x="1" y="1" width="894" height="318" rx="6" fill="none" stroke-dasharray="6 6" style="stroke:var(--gray-500)"/>
+  <rect x="1" y="1" width="936" height="318" rx="6" fill="none" stroke-dasharray="6 6" style="stroke:var(--gray-500)"/>
   <text x="80" y="290" font-size="15" style="fill:var(--gray-500)">clear space: 0.5 H on every side</text>
 
   <!-- x-height band and the shared centre line -->
   <g stroke-width="1" style="stroke:var(--gray-500)">
-    <line x1="238" y1="130" x2="836" y2="130" stroke-dasharray="3 4"/>
-    <line x1="238" y1="190" x2="836" y2="190" stroke-dasharray="3 4"/>
-    <line x1="60" y1="160" x2="836" y2="160" stroke-dasharray="10 5"/>
+    <line x1="238" y1="128.8" x2="870" y2="128.8" stroke-dasharray="3 4"/>
+    <line x1="238" y1="191.2" x2="870" y2="191.2" stroke-dasharray="3 4"/>
+    <line x1="60" y1="160" x2="870" y2="160" stroke-dasharray="10 5"/>
   </g>
-  <text x="842" y="135" font-size="15" style="fill:var(--gray-500)">0.4 H</text>
-  <text x="842" y="165" font-size="15" style="fill:var(--gray-500)">centre</text>
+  <text x="876" y="133.8" font-size="15" style="fill:var(--gray-500)">0.4 H</text>
+  <text x="876" y="165" font-size="15" style="fill:var(--gray-500)">centre</text>
 
   <!-- the mark -->
   <g transform="translate(80 80) scale(0.4651) translate(-112 -112)">
@@ -25,7 +24,7 @@
   </g>
 
   <!-- the name -->
-  <text x="238" y="190" font-size="114.29" font-weight="700" fill="currentColor">open<tspan style="fill:var(--color-link)">chack</tspan></text>
+  <text x="238" y="191.2" font-size="114.29" font-weight="700" fill="currentColor">open<tspan style="fill:var(--color-link)">chack</tspan></text>
 
   <!-- H: the mark's height -->
   <g stroke-width="1.5" style="stroke:var(--gray-500)">
