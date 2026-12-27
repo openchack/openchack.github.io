@@ -1,6 +1,14 @@
 ---
 title: openchack
 description: "openchack: a chack (Malayalam for sack) of open-source tools, giving back to the community. Starting with xscan, a security scanner for Crossplane."
+# The title is the logo with its name, by the brand page's rules. No home:
+# this page is openchack's home page.
+brand:
+  markLight: /brand/openchack-mark.svg
+  wordmark: ["open", "chack"]
+  # Jute-deep on light, Jute-light on dark, as in the top bar.
+  accent: "#8A5C2E"
+  accentDark: "#D8A866"
 ---
 
 # openchack
@@ -15,14 +23,15 @@ Everything here is open source under the [Apache License 2.0](https://github.com
 
 ## Projects
 
-### [xscan](projects/xscan/)
+### xscan {brand="projects/xscan"}
 
 Security scanner for Crossplane. It finds misconfigurations in CI, in rendered compositions and in live clusters: public buckets, static cloud credentials, privileged pods, and more.
 
 - Docs: [xscan.openchack.com](https://xscan.openchack.com/)
+- Overview: [openchack.com/projects/xscan](projects/xscan/)
 - Source: [github.com/openchack/xscan](https://github.com/openchack/xscan)
 
-### [cred-share](projects/cred-share/)
+### cred-share {brand="projects/cred-share"}
 
 A safer way to share a password, token or file over chat or email than pasting it in. No server and no account: two pasted messages, built on age.
 
