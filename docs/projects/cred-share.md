@@ -21,32 +21,62 @@ brand:
 
 **A safer way to share a secret over chat or email.** It's not a secrets manager or a vault. But when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email, it beats pasting the secret straight in: the chat only ever holds a public key and an encrypted message. There is no server and no account.
 
-Alice asks Bob for a password. The first time, she sends him her public key and he saves it. The next day only the encrypted message crosses the chat.
+Thakku asks Makku for a password. The first time, she sends him her public key and he saves it. The next day only the encrypted message crosses the chat.
 
-![Two screens side by side, Alice's and Bob's, each a chat with the other person above a terminal. Alice asks Bob for the staging DB password and Bob asks her to run cred-share receive. She runs it and sends her public key; Bob runs cred-share send -save alice and sends back the encrypted message, which Alice decrypts in her terminal. The next day Bob runs cred-share send -to alice, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
+![Two screens side by side, Thakku's and Makku's, each a chat with the other person above a terminal. Thakku asks Makku for the staging DB password and Makku asks her to run cred-share receive. She runs it and sends her public key; Makku runs cred-share send -save thakku and sends back the encrypted message, which Thakku decrypts in her terminal. The next day Makku runs cred-share send -to thakku, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
 - **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
-- **Saved contacts:** `-save alice` keeps the receiver's key, so next time `cred-share send -to alice` is enough and they don't send their key again. A saved name never switches to a different key.
+- **Saved contacts:** `-save thakku` keeps the receiver's key, so next time `cred-share send -to thakku` is enough and they don't send their key again. A saved name never switches to a different key.
 
 ## Install
 
-With [Homebrew](https://brew.sh) on macOS or Linux:
+{{< tabs >}}
+{{% tab "macOS" %}}
+With [Homebrew](https://brew.sh) (also works on Linux):
 
 ```sh
 brew install openchack/tap/cred-share
 ```
+{{% /tab %}}
+{{% tab "Ubuntu, Debian" %}}
+```sh
+curl -LO https://github.com/openchack/cred-share/releases/latest/download/cred-share_linux_amd64.deb
+sudo apt install ./cred-share_linux_amd64.deb
+```
 
-Already on 1.x? Run `brew upgrade cred-share`. Version 2 can't read 1.x keys or messages, so both of you need it.
+On ARM, use `arm64` in place of `amd64`. To upgrade, run the same commands again.
+{{% /tab %}}
+{{% tab "Red Hat, Fedora" %}}
+On Red Hat, Fedora, Rocky or AlmaLinux:
 
-With Go:
+```sh
+sudo dnf install https://github.com/openchack/cred-share/releases/latest/download/cred-share_linux_amd64.rpm
+```
+
+On ARM, use `arm64` in place of `amd64`. To upgrade, run the same command again.
+{{% /tab %}}
+{{% tab "Windows" %}}
+With [Scoop](https://scoop.sh):
+
+```powershell
+scoop bucket add openchack https://github.com/openchack/scoop-bucket
+scoop install cred-share
+```
+
+Upgrade with `scoop update cred-share`.
+{{% /tab %}}
+{{% tab "Go" %}}
+On any system with Go:
 
 ```sh
 go install github.com/openchack/cred-share/v2@latest
 ```
+{{% /tab %}}
+{{< /tabs >}}
 
-Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest).
+Or download a signed build for macOS, Linux or Windows from the [releases page](https://github.com/openchack/cred-share/releases/latest). Already on 1.x? Upgrade the same way you installed. Version 2 can't read 1.x keys or messages, so both of you need it.
 
 Source and usage: [github.com/openchack/cred-share](https://github.com/openchack/cred-share). What's planned and in progress: [cred-share kanban](https://github.com/orgs/openchack/projects/3).
 
