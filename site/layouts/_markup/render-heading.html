@@ -1,13 +1,16 @@
 {{- /*
   Headings, as hugo-book v0.14 draws them (anchor link included), except a page's
-  title (level 1) on a page with a `brand` block in its front matter: that
-  shows the project's mark, then its name in its accent colour (the text
-  colour, for a brand without an accent). The mark has a light and a dark
+  title (level 1) on a page with a `brand` block in its front matter, and a
+  heading of any level with a `brand` attribute naming such a page
+  (`### xscan {brand="projects/xscan"}`): those show the brand's mark, then
+  its name in its accent colour (the text colour, for a brand without an
+  accent; with `wordmark`, only the parts after the first). The mark has a light and a dark
   version, and the one for the current theme shows. Mark and name follow
   the logo-with-name rules on the brand page (docs/brand.md): the mark is
   1.4 times the name's font size, 0.15 of its height from the name, and
-  centred on the middle of the name's lowercase letters. With `home`, the
-  project's home page elsewhere, the pair links there. The Markdown copy of
+  centred on the middle of the name's lowercase letters. The pair links to
+  the brand's home page: `home` if set, else the page that holds the brand
+  block, except on that page itself. The Markdown copy of
   the page keeps a plain "# name".
 
     brand:
@@ -25,9 +28,26 @@
       # place of mark + typed name, with the name as their alt text.
       logoLight: https://xscan.openchack.com/images/xscan-logo.svg
       logoDark: https://xscan.openchack.com/images/xscan-logo-dark.svg
+      # Optional, for a name in two colours (openchack): the first part in
+      # the text colour, the rest in the accent.
+      wordmark: ["open", "chack"]
 */ -}}
-{{- $brand := .Page.Params.brand -}}
-{{- if and (eq .Level 1) $brand -}}
+{{- $brandPage := "" -}}
+{{- with .Attributes.brand -}}
+  {{- $brandPage = site.GetPage . -}}
+  {{- if not $brandPage }}{{ errorf "%s: heading brand %q: no such page" $.Page.File.Path . }}{{ end -}}
+{{- else -}}
+  {{- if eq .Level 1 }}{{ $brandPage = .Page }}{{ end -}}
+{{- end -}}
+{{- $brand := "" -}}
+{{- with $brandPage }}{{ $brand = .Params.brand }}{{ end -}}
+{{- if and .Attributes.brand (not $brand) }}{{ errorf "%s: heading brand %q: that page has no brand block" .Page.File.Path .Attributes.brand }}{{ end -}}
+{{- $home := "" -}}
+{{- if $brand -}}
+  {{- $home = $brand.home -}}
+  {{- if and (not $home) (ne $brandPage.RelPermalink .Page.RelPermalink) }}{{ $home = $brandPage.RelPermalink }}{{ end -}}
+{{- end -}}
+{{- if $brand -}}
 {{- $logo := $brand.logoLight -}}
 {{- $light := $brand.markLight -}}
 {{- if not (or $logo $light) }}{{ errorf "%s: brand.markLight (or brand.logoLight) is required" .Page.File.Path }}{{ end -}}
@@ -41,27 +61,31 @@
 .product-title{display:flex;align-items:center;--mark-height:1.4em}
 .product-title a{display:flex;flex:none;gap:0;align-items:center;color:inherit;text-decoration:none}
 .product-title a:hover .name{text-decoration:underline}
-.product-title .name{text-box:trim-both ex alphabetic;position:relative;top:calc(var(--mark-height) * var(--name-shift,0))}
+.product-title .name{font-weight:700;text-box:trim-both ex alphabetic;position:relative;top:calc(var(--mark-height) * var(--name-shift,0))}
 @supports not (text-box:trim-both ex alphabetic){.product-title .name{top:calc(var(--mark-height) * var(--name-shift,0) - .1em)}}
 .product-title img{display:block;height:var(--mark-height);width:auto;margin-inline-end:calc(var(--mark-height) * .15)}
 .product-title img.logo{margin-inline-end:0}
 .product-title .mark-dark,html[data-theme="dark"] .product-title .mark-light{display:none}
 html[data-theme="dark"] .product-title .mark-dark{display:block}
-.product-title .name{color:var(--product-accent,inherit)}
-html[data-theme="dark"] .product-title .name{color:var(--product-accent-dark,var(--product-accent,inherit))}
+.product-title .name:not(.wordmark),.product-title .accent{color:var(--product-accent,inherit)}
+html[data-theme="dark"] .product-title :is(.name:not(.wordmark),.accent){color:var(--product-accent-dark,var(--product-accent,inherit))}
 </style>
-<h1 id="{{ .Anchor }}" class="product-title"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
-  {{- with $brand.home }}<a href="{{ . }}">{{ end }}
+<h{{ .Level }} id="{{ .Anchor }}" class="product-title"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{- with $home }}<a href="{{ . }}">{{ end }}
   {{- if $logo }}
   <img class="logo mark-light" src="{{ $logo }}" alt="{{ .Text }}">
   <img class="logo mark-dark" src="{{ $logoDark }}" alt="{{ .Text }}">
   {{- else }}
   <img class="mark-light" src="{{ $light }}" alt="">
   <img class="mark-dark" src="{{ $dark }}" alt="">
+  {{- with $brand.wordmark }}
+  <span class="name wordmark">{{ index . 0 }}<span class="accent">{{ delimit (after 1 .) "" }}</span></span>
+  {{- else }}
   <span class="name">{{ .Text }}</span>
   {{- end }}
-  {{- with $brand.home }}</a>{{ end }}
-</h1>
+  {{- end }}
+  {{- with $home }}</a>{{ end }}
+</h{{ .Level }}>
 {{- else -}}
 <h{{ .Level }} id="{{ .Anchor }}" {{- with .Attributes.class -}}class="{{ . }}"{{- end -}}>
   {{- .Text -}}

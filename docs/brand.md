@@ -20,6 +20,7 @@ Write the name as one word, **openchack**, with "open" in the text colour and "c
 
 Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.github.io/tree/main/brand)):
 
+- Logo with name: [for light backgrounds (SVG)](/brand/openchack-logo.svg) · [for dark backgrounds (SVG)](/brand/openchack-logo-dark.svg)
 - [Sack (SVG)](/brand/openchack-mark.svg)
 - [Avatar, the sack on Ink (SVG)](/brand/openchack-avatar.svg) · [PNG, 512px](/brand/openchack-avatar.png)
 - [Favicon (SVG)](/brand/openchack-favicon.svg) · [PNG, 64px](/brand/openchack-favicon.png)
@@ -37,6 +38,7 @@ Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.git
 {{< /diagram >}}
 
 - The name is set in Inter Bold: "open" in the text colour, "chack" in Jute.
+- Where CSS can't place the name, such as a README or a GitHub profile, use the [logo files](/brand/openchack-logo.svg): sack and name together, the name outlined in Inter Bold, already measured.
 - It links to [openchack.com](https://openchack.com/), as the top bar here and "by openchack" on project sites do.
 
 ## xscan
@@ -82,6 +84,7 @@ The mark: a chat bubble with four password dots, a secret sent over chat. It has
 
 Downloads:
 
+- Logo with name: [for light backgrounds (SVG)](/brand/cred-share/cred-share-logo.svg) · [for dark backgrounds (SVG)](/brand/cred-share/cred-share-logo-dark.svg)
 - Mark: [for light backgrounds (SVG)](/brand/cred-share/cred-share-mark.svg) · [for dark backgrounds (SVG)](/brand/cred-share/cred-share-mark-dark.svg)
 - [Avatar, the mark on Ink (SVG)](/brand/cred-share/cred-share-avatar.svg) · [PNG, 512px](/brand/cred-share/cred-share-avatar.png)
 - [Favicon (SVG, follows the browser's light or dark mode)](/brand/cred-share/cred-share-favicon.svg) · [PNG, 64px](/brand/cred-share/cred-share-favicon.png)
@@ -99,6 +102,7 @@ Downloads:
 
 - The name is set in Inter Bold, in the text colour, since cred-share has no accent. Keep the hyphen.
 - **Vertical alignment:** the middle of the name's lowercase letters lines up with the dots, not with the centre of the mark's box. H is the whole bubble, tail included, and the tail pulls the box's centre down, so the name sits 0.089 H above it: the dots are 0.411 H from the top of the box. In CSS, after centring, `top: calc(var(--mark-height) * -0.089)` on the name.
+- Where CSS can't place the name, such as a README or a social card, use the [logo files](/brand/cred-share/cred-share-logo.svg): mark and name together, the name outlined in Inter Bold, already measured.
 - It links to [openchack.com/projects/cred-share](/projects/cred-share/), cred-share's home page.
 
 ## Colours
