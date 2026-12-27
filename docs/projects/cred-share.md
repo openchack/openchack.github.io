@@ -21,9 +21,9 @@ brand:
 
 **A safer way to share a secret over chat or email.** It's not a secrets manager or a vault. But when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email, it beats pasting the secret straight in: the chat only ever holds a public key and an encrypted message. There is no server and no account.
 
-Thakku asks Makku for a password. The first time, she sends him her public key and he saves it. The next day only the encrypted message crosses the chat.
+Thakku asks Makku for a password. The first time, Thakku sends a public key and Makku saves it. The next day only the encrypted message crosses the chat.
 
-![Two screens side by side, Thakku's and Makku's, each a chat with the other person above a terminal. Thakku asks Makku for the staging DB password and Makku asks her to run cred-share receive. She runs it and sends her public key; Makku runs cred-share send -save thakku and sends back the encrypted message, which Thakku decrypts in her terminal. The next day Makku runs cred-share send -to thakku, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
+![Two screens side by side, Thakku's and Makku's, each a chat with the other person above a terminal. Thakku asks Makku for the staging DB password, and Makku asks Thakku to run cred-share receive. Thakku runs it and sends the public key; Makku runs cred-share send -save thakku and sends back the encrypted message, which Thakku decrypts in the terminal. The next day Makku runs cred-share send -to thakku, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
