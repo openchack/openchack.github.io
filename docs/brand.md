@@ -128,6 +128,22 @@ Downloads:
 | {{< swatch "#FFCD3C" >}} | Yellow | xscan: the mark and social card only |
 | {{< swatch "#13263F" >}} {{< swatch "#E6EEF6" >}} | Ink and Mist | cred-share: no accent of its own; the neutrals |
 
+## Fonts
+
+openchack uses the fonts already on the reader's device, and no web fonts. Pages load nothing extra, nothing is fetched from a font service, and text looks native on every system.
+
+| Use | Font stack | Weights |
+|---|---|---|
+| Text, headings and names next to a mark | `system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif` (San Francisco on Apple devices, Segoe UI on Windows, Roboto on Android) | Regular (400) for text. Bold (700) for the names of openchack and cred-share next to their marks, and for emphasis |
+| Code, commands and terminal output | `ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace` | Regular (400) |
+| Images made outside a browser, such as social cards | `"Helvetica Neue", Helvetica, Arial, sans-serif` | Bold (700) for the headline, regular (400) for the rest |
+
+- **xscan's name is drawn, not set in a font.** Use its logo files rather than typing "xscan" next to the mark.
+- **Lower case** for every project name, including at the start of a sentence: openchack, xscan, cred-share.
+- **Don't** add a web font, a display or script face, or a light weight (under 400) for text. Diagrams on these pages use the system font too, so they match the page around them.
+
+The docs theme sets these stacks, through hugo-book, for every site.
+
 ## Rules
 
 - **Neutrals carry the layout.** The accent is only for links, the second half of the name, and the mark.
