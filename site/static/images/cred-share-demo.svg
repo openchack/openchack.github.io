@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1094 566" width="1094" height="566" role="img" aria-labelledby="t">
+<title id="t">A chat: Alice asks Bob for the staging DB password; Bob asks her to run cred-share receive. Alice posts her public key, Bob runs cred-share send -save alice and posts the encrypted message, and Alice decrypts it in her terminal. The next day Alice asks for the deploy token: Bob runs cred-share send -to alice, since her key was saved, and only the encrypted message crosses the chat.</title>
+<defs><clipPath id="chatclip"><rect x="0" y="36" width="1094" height="248"/></clipPath></defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;white-space:pre}
+.ui{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.a1{opacity:0}.a1{animation:k1 42.00s linear infinite}@keyframes k1{0%,11.904%{opacity:0}11.905%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a2{animation:k2 42.00s infinite steps(18,end)}@keyframes k2{0%,12.857%{transform:translateX(0)}14.286%,100%{transform:translateX(140.4px)}}
+.a3{opacity:0}.a3{animation:k3 42.00s linear infinite}@keyframes k3{0%,14.999%{opacity:0}15.000%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a4{opacity:0}.a4{animation:k4 42.00s linear infinite}@keyframes k4{0%,14.999%{opacity:0}15.000%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a5{opacity:0}.a5{animation:k5 42.00s linear infinite}@keyframes k5{0%,14.999%{opacity:0}15.000%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a6{opacity:0}.a6{animation:k6 42.00s linear infinite}@keyframes k6{0%,14.999%{opacity:0}15.000%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a7{opacity:0}.a7{animation:k7 42.00s linear infinite}@keyframes k7{0%,19.523%{opacity:0}19.524%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a8{animation:k8 42.00s infinite steps(27,end)}@keyframes k8{0%,20.476%{transform:translateX(0)}22.619%,100%{transform:translateX(210.6px)}}
+.a9{opacity:0}.a9{animation:k9 42.00s linear infinite}@keyframes k9{0%,23.332%{opacity:0}23.333%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a10{opacity:0}.a10{animation:k10 42.00s linear infinite}@keyframes k10{0%,24.761%{opacity:0}24.762%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a11{opacity:0}.a11{animation:k11 42.00s linear infinite}@keyframes k11{0%,24.761%{opacity:0}24.762%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a12{opacity:0}.a12{animation:k12 42.00s linear infinite}@keyframes k12{0%,25.713%{opacity:0}25.714%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a13{opacity:0}.a13{animation:k13 42.00s linear infinite}@keyframes k13{0%,25.713%{opacity:0}25.714%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a14{opacity:0}.a14{animation:k14 42.00s linear infinite}@keyframes k14{0%,26.904%{opacity:0}26.905%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a15{opacity:0}.a15{animation:k15 42.00s linear infinite}@keyframes k15{0%,30.713%{opacity:0}30.714%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a16{opacity:0}.a16{animation:k16 42.00s linear infinite}@keyframes k16{0%,30.713%{opacity:0}30.714%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a17{opacity:0}.a17{animation:k17 42.00s linear infinite}@keyframes k17{0%,30.713%{opacity:0}30.714%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a18{opacity:0}.a18{animation:k18 42.00s linear infinite}@keyframes k18{0%,14.999%{opacity:0}15.000%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a19{opacity:0}.a19{animation:k19 42.00s linear infinite}@keyframes k19{0%,35.951%{opacity:0}35.952%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a20{opacity:0}.a20{animation:k20 42.00s linear infinite}@keyframes k20{0%,35.951%{opacity:0}35.952%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a21{opacity:0}.a21{animation:k21 42.00s linear infinite}@keyframes k21{0%,37.142%{opacity:0}37.143%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a22{opacity:0}.a22{animation:k22 42.00s linear infinite}@keyframes k22{0%,37.142%{opacity:0}37.143%,46.429%{opacity:1}46.430%,100%{opacity:0}}
+.a23{animation:k23 42.00s linear infinite}@keyframes k23{0%,54.999%{opacity:0}55.000%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a24{animation:k24 42.00s infinite steps(25,end)}@keyframes k24{0%,55.952%{transform:translateX(0)}57.937%,100%{transform:translateX(195.0px)}}
+.a25{animation:k25 42.00s linear infinite}@keyframes k25{0%,58.650%{opacity:0}58.651%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a26{animation:k26 42.00s linear infinite}@keyframes k26{0%,59.840%{opacity:0}59.841%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a27{animation:k27 42.00s linear infinite}@keyframes k27{0%,63.650%{opacity:0}63.651%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a28{animation:k28 42.00s linear infinite}@keyframes k28{0%,63.650%{opacity:0}63.651%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a29{animation:k29 42.00s linear infinite}@keyframes k29{0%,68.412%{opacity:0}68.413%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a30{animation:k30 42.00s infinite steps(45,end)}@keyframes k30{0%,69.365%{transform:translateX(0)}72.937%,100%{transform:translateX(351.0px)}}
+.a31{animation:k31 42.00s linear infinite}@keyframes k31{0%,73.888%{opacity:0}73.889%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a32{animation:k32 42.00s linear infinite}@keyframes k32{0%,73.888%{opacity:0}73.889%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.a33{animation:k33 42.00s linear infinite}@keyframes k33{0%,10.951%{opacity:0}10.952%,96.000%{opacity:1}100.000%,100%{opacity:0}}
+.m0{animation:m0 42.00s linear infinite;opacity:0}@keyframes m0{0%,1.189%{opacity:0;transform:translateY(8px)}1.667%{opacity:1;transform:translateY(0)}6.190%{transform:translateY(-0px)}6.905%{transform:translateY(-40px)}17.619%{transform:translateY(-40px)}18.333%{transform:translateY(-80px)}33.095%{transform:translateY(-80px)}33.810%{transform:translateY(-120px)}40.238%{transform:translateY(-120px)}40.952%{transform:translateY(-160px)}46.429%{transform:translateY(-160px)}47.143%{transform:translateY(-200px)}47.857%{transform:translateY(-200px)}48.571%{transform:translateY(-240px)}52.619%{transform:translateY(-240px)}53.333%{transform:translateY(-280px)}66.032%{transform:translateY(-280px)}66.746%{transform:translateY(-320px)}77.222%{transform:translateY(-320px)}77.937%{transform:translateY(-360px)}81.508%{transform:translateY(-360px)}82.222%{transform:translateY(-400px)}85.794%{transform:translateY(-400px)}86.508%{transform:translateY(-440px)}96%{opacity:1;transform:translateY(-440px)}100%{opacity:0;transform:translateY(-440px)}}
+.m1{animation:m1 42.00s linear infinite;opacity:0}@keyframes m1{0%,6.189%{opacity:0;transform:translateY(8px)}6.667%{opacity:1;transform:translateY(0)}17.619%{transform:translateY(-0px)}18.333%{transform:translateY(-40px)}33.095%{transform:translateY(-40px)}33.810%{transform:translateY(-80px)}40.238%{transform:translateY(-80px)}40.952%{transform:translateY(-120px)}46.429%{transform:translateY(-120px)}47.143%{transform:translateY(-160px)}47.857%{transform:translateY(-160px)}48.571%{transform:translateY(-200px)}52.619%{transform:translateY(-200px)}53.333%{transform:translateY(-240px)}66.032%{transform:translateY(-240px)}66.746%{transform:translateY(-280px)}77.222%{transform:translateY(-280px)}77.937%{transform:translateY(-320px)}81.508%{transform:translateY(-320px)}82.222%{transform:translateY(-360px)}85.794%{transform:translateY(-360px)}86.508%{transform:translateY(-400px)}96%{opacity:1;transform:translateY(-400px)}100%{opacity:0;transform:translateY(-400px)}}
+.m2{animation:m2 42.00s linear infinite;opacity:0}@keyframes m2{0%,17.618%{opacity:0;transform:translateY(8px)}18.095%{opacity:1;transform:translateY(0)}33.095%{transform:translateY(-0px)}33.810%{transform:translateY(-40px)}40.238%{transform:translateY(-40px)}40.952%{transform:translateY(-80px)}46.429%{transform:translateY(-80px)}47.143%{transform:translateY(-120px)}47.857%{transform:translateY(-120px)}48.571%{transform:translateY(-160px)}52.619%{transform:translateY(-160px)}53.333%{transform:translateY(-200px)}66.032%{transform:translateY(-200px)}66.746%{transform:translateY(-240px)}77.222%{transform:translateY(-240px)}77.937%{transform:translateY(-280px)}81.508%{transform:translateY(-280px)}82.222%{transform:translateY(-320px)}85.794%{transform:translateY(-320px)}86.508%{transform:translateY(-360px)}96%{opacity:1;transform:translateY(-360px)}100%{opacity:0;transform:translateY(-360px)}}
+.m3{animation:m3 42.00s linear infinite;opacity:0}@keyframes m3{0%,33.094%{opacity:0;transform:translateY(8px)}33.571%{opacity:1;transform:translateY(0)}40.238%{transform:translateY(-0px)}40.952%{transform:translateY(-40px)}46.429%{transform:translateY(-40px)}47.143%{transform:translateY(-80px)}47.857%{transform:translateY(-80px)}48.571%{transform:translateY(-120px)}52.619%{transform:translateY(-120px)}53.333%{transform:translateY(-160px)}66.032%{transform:translateY(-160px)}66.746%{transform:translateY(-200px)}77.222%{transform:translateY(-200px)}77.937%{transform:translateY(-240px)}81.508%{transform:translateY(-240px)}82.222%{transform:translateY(-280px)}85.794%{transform:translateY(-280px)}86.508%{transform:translateY(-320px)}96%{opacity:1;transform:translateY(-320px)}100%{opacity:0;transform:translateY(-320px)}}
+.m4{animation:m4 42.00s linear infinite;opacity:0}@keyframes m4{0%,40.237%{opacity:0;transform:translateY(8px)}40.714%{opacity:1;transform:translateY(0)}46.429%{transform:translateY(-0px)}47.143%{transform:translateY(-40px)}47.857%{transform:translateY(-40px)}48.571%{transform:translateY(-80px)}52.619%{transform:translateY(-80px)}53.333%{transform:translateY(-120px)}66.032%{transform:translateY(-120px)}66.746%{transform:translateY(-160px)}77.222%{transform:translateY(-160px)}77.937%{transform:translateY(-200px)}81.508%{transform:translateY(-200px)}82.222%{transform:translateY(-240px)}85.794%{transform:translateY(-240px)}86.508%{transform:translateY(-280px)}96%{opacity:1;transform:translateY(-280px)}100%{opacity:0;transform:translateY(-280px)}}
+.m5{animation:m5 42.00s linear infinite;opacity:0}@keyframes m5{0%,46.428%{opacity:0;transform:translateY(8px)}46.905%{opacity:1;transform:translateY(0)}47.857%{transform:translateY(-0px)}48.571%{transform:translateY(-40px)}52.619%{transform:translateY(-40px)}53.333%{transform:translateY(-80px)}66.032%{transform:translateY(-80px)}66.746%{transform:translateY(-120px)}77.222%{transform:translateY(-120px)}77.937%{transform:translateY(-160px)}81.508%{transform:translateY(-160px)}82.222%{transform:translateY(-200px)}85.794%{transform:translateY(-200px)}86.508%{transform:translateY(-240px)}96%{opacity:1;transform:translateY(-240px)}100%{opacity:0;transform:translateY(-240px)}}
+.m6{animation:m6 42.00s linear infinite;transform:translateY(-200px)}@keyframes m6{0%,47.856%{opacity:0;transform:translateY(8px)}48.333%{opacity:1;transform:translateY(0)}52.619%{transform:translateY(-0px)}53.333%{transform:translateY(-40px)}66.032%{transform:translateY(-40px)}66.746%{transform:translateY(-80px)}77.222%{transform:translateY(-80px)}77.937%{transform:translateY(-120px)}81.508%{transform:translateY(-120px)}82.222%{transform:translateY(-160px)}85.794%{transform:translateY(-160px)}86.508%{transform:translateY(-200px)}96%{opacity:1;transform:translateY(-200px)}100%{opacity:0;transform:translateY(-200px)}}
+.m7{animation:m7 42.00s linear infinite;transform:translateY(-160px)}@keyframes m7{0%,52.618%{opacity:0;transform:translateY(8px)}53.095%{opacity:1;transform:translateY(0)}66.032%{transform:translateY(-0px)}66.746%{transform:translateY(-40px)}77.222%{transform:translateY(-40px)}77.937%{transform:translateY(-80px)}81.508%{transform:translateY(-80px)}82.222%{transform:translateY(-120px)}85.794%{transform:translateY(-120px)}86.508%{transform:translateY(-160px)}96%{opacity:1;transform:translateY(-160px)}100%{opacity:0;transform:translateY(-160px)}}
+.m8{animation:m8 42.00s linear infinite;transform:translateY(-120px)}@keyframes m8{0%,66.031%{opacity:0;transform:translateY(8px)}66.508%{opacity:1;transform:translateY(0)}77.222%{transform:translateY(-0px)}77.937%{transform:translateY(-40px)}81.508%{transform:translateY(-40px)}82.222%{transform:translateY(-80px)}85.794%{transform:translateY(-80px)}86.508%{transform:translateY(-120px)}96%{opacity:1;transform:translateY(-120px)}100%{opacity:0;transform:translateY(-120px)}}
+.m9{animation:m9 42.00s linear infinite;transform:translateY(-80px)}@keyframes m9{0%,77.221%{opacity:0;transform:translateY(8px)}77.698%{opacity:1;transform:translateY(0)}81.508%{transform:translateY(-0px)}82.222%{transform:translateY(-40px)}85.794%{transform:translateY(-40px)}86.508%{transform:translateY(-80px)}96%{opacity:1;transform:translateY(-80px)}100%{opacity:0;transform:translateY(-80px)}}
+.m10{animation:m10 42.00s linear infinite;transform:translateY(-40px)}@keyframes m10{0%,81.507%{opacity:0;transform:translateY(8px)}81.984%{opacity:1;transform:translateY(0)}85.794%{transform:translateY(-0px)}86.508%{transform:translateY(-40px)}96%{opacity:1;transform:translateY(-40px)}100%{opacity:0;transform:translateY(-40px)}}
+.m11{animation:m11 42.00s linear infinite;transform:translateY(-0px)}@keyframes m11{0%,85.793%{opacity:0;transform:translateY(8px)}86.270%{opacity:1;transform:translateY(0)}96%{opacity:1;transform:translateY(-0px)}100%{opacity:0;transform:translateY(-0px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.75" y="0.75" width="1092.9" height="286.5" rx="12" fill="#0B1A2E" stroke="#5A6B80" stroke-width="1.5"/>
+<path d="M0.75 12.75a12 12 0 0 1 12-12h1068.9a12 12 0 0 1 12 12v26.5H0.75z" fill="#13263F"/>
+<text class="ui" x="16.0" y="25" fill="#E6EEF6" font-size="14" font-weight="700"># team-platform</text>
+<text class="ui" x="1078.4" y="25" fill="#9FB4CC" font-size="12" text-anchor="end">Alice, Bob</text>
+<g clip-path="url(#chatclip)">
+<g class="m0"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="385.0" height="30" rx="15" fill="#13263F"/><text class="ui" x="66.0" y="264.0" fill="#E6EEF6" font-size="14">Hey Bob, could you send me the staging DB password?</text></g>
+<g class="m1"><circle cx="1065.4" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="1065.4" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">B</text><rect x="503.4" y="244.0" width="539.0" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="517.4" y="264.0" fill="#E6EEF6" font-size="14">Sure, but not in plain chat. Run cred-share receive and send me your key.</text></g>
+<g class="m2"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="511.6" height="30" rx="15" fill="#13263F"/><text class="" x="66.0" y="264.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1amtgq98kn0rgv6cey6c0yk222ku47elfjtuzlrxhy2rux9gukueqerauj3</text>
+</g>
+<g class="m3"><circle cx="1065.4" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="1065.4" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">B</text><rect x="562.0" y="244.0" width="480.4" height="30" rx="15" fill="#1E3A5C"/><text class="" x="576.0" y="264.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBlbko2OCt…</text>
+</g>
+<g class="m4"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="133.0" height="30" rx="15" fill="#13263F"/><text class="ui" x="66.0" y="264.0" fill="#E6EEF6" font-size="14">Got it, thanks!</text></g>
+<g class="m5"><line x1="16" y1="259.0" x2="1078" y2="259.0" stroke="#1E3A5C"/><rect x="507.2" y="248.0" width="80.0" height="22" rx="11" fill="#13263F" stroke="#1E3A5C"/><text class="ui" x="547.2" y="263.0" fill="#9FB4CC" font-size="12" font-weight="700" text-anchor="middle">Next day</text></g>
+<g class="m6"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="322.0" height="30" rx="15" fill="#13263F"/><text class="ui" x="66.0" y="264.0" fill="#E6EEF6" font-size="14">Morning! Could I get the deploy token too?</text></g>
+<g class="m7"><circle cx="1065.4" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="1065.4" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">B</text><rect x="594.4" y="244.0" width="448.0" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="608.4" y="264.0" fill="#E6EEF6" font-size="14">On it. I saved your key last time, no need to send it again.</text></g>
+<g class="m8"><circle cx="1065.4" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="1065.4" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">B</text><rect x="562.0" y="244.0" width="480.4" height="30" rx="15" fill="#1E3A5C"/><text class="" x="576.0" y="264.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSAydHZMZHg…</text>
+</g>
+<g class="m9"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="259.0" height="30" rx="15" fill="#13263F"/><text class="ui" x="66.0" y="264.0" fill="#E6EEF6" font-size="14">That was quick! No key this time?</text></g>
+<g class="m10"><circle cx="1065.4" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="1065.4" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">B</text><rect x="636.4" y="244.0" width="406.0" height="30" rx="15" fill="#1E3A5C"/><text class="ui" x="650.4" y="264.0" fill="#E6EEF6" font-size="14">Saved as alice. And the chat only ever saw ciphertext.</text></g>
+<g class="m11"><circle cx="29.0" cy="259.0" r="13" fill="#5A6B80"/><text class="ui" x="29.0" y="263.5" fill="#E6EEF6" font-size="13" font-weight="700" text-anchor="middle">A</text><rect x="52.0" y="244.0" width="294.0" height="30" rx="15" fill="#13263F"/><text class="ui" x="66.0" y="264.0" fill="#E6EEF6" font-size="14">Nice. I&#39;ll rotate it after the deploy.</text></g>
+</g>
+<g class="a33" transform="translate(0 308.0)">
+<rect x="0.0" width="535.2" height="258.0" rx="10" fill="#0B1A2E"/>
+<path d="M0.0 10a10 10 0 0 1 10-10h515.2a10 10 0 0 1 10 10v22H0.0z" fill="#13263F"/>
+<circle cx="20.0" cy="16" r="6" fill="#5A6B80"/>
+<circle cx="40.0" cy="16" r="6" fill="#5A6B80"/>
+<circle cx="60.0" cy="16" r="6" fill="#5A6B80"/>
+<text class="ui" x="267.6" y="20" fill="#9FB4CC" font-size="12" text-anchor="middle">Alice · receiver</text>
+<g class="a1"><text class="" x="18.0" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
+<text class="" x="33.6" y="61.0" fill="#E6EEF6" textLength="140.4" lengthAdjust="spacingAndGlyphs">cred-share receive</text>
+<rect class="a2" x="33.6" y="48.0" width="148.2" height="20" fill="#0B1A2E"/></g>
+<text class="a3" x="18.0" y="81.0" fill="#9FB4CC" textLength="312.0" lengthAdjust="spacingAndGlyphs">Your public key (send it to the sender):</text>
+<text class="a4" x="18.0" y="101.0" fill="#E6EEF6" textLength="483.6" lengthAdjust="spacingAndGlyphs">age1amtgq98kn0rgv6cey6c0yk222ku47elfjtuzlrxhy2rux9gukueqerauj3</text>
+<text class="a5" x="18.0" y="121.0" fill="#9FB4CC" textLength="475.8" lengthAdjust="spacingAndGlyphs">Fingerprint: 4114-280b-0225-a29c  (confirm it with the sender</text>
+<text class="a6" x="18.0" y="141.0" fill="#9FB4CC" textLength="187.2" lengthAdjust="spacingAndGlyphs">  by phone or in person)</text>
+<text class="a18" x="18.0" y="181.0" fill="#9FB4CC" textLength="460.2" lengthAdjust="spacingAndGlyphs">Paste the message from the sender, or press Enter to quit: </text>
+<text class="a19" x="478.2" y="181.0" fill="#E6EEF6" textLength="39.0" lengthAdjust="spacingAndGlyphs">cs1.Y</text>
+<text class="a20" x="18.0" y="201.0" fill="#E6EEF6" textLength="413.4" lengthAdjust="spacingAndGlyphs">WdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBlbko2OCt…</text>
+<text class="a21" x="18.0" y="221.0" fill="#9FB4CC" textLength="132.6" lengthAdjust="spacingAndGlyphs">Decrypted secret:</text>
+<text class="a22" x="18.0" y="241.0" fill="#5FD4A0" font-weight="700" textLength="327.6" lengthAdjust="spacingAndGlyphs">staging DB password: correct-horse-battery</text>
+<g class="a29"><text class="" x="18.0" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
+<text class="" x="33.6" y="61.0" fill="#E6EEF6" textLength="351.0" lengthAdjust="spacingAndGlyphs">cred-share receive cs1.YWdlLWVuY3J5cHRpb24…</text>
+<rect class="a30" x="33.6" y="48.0" width="358.8" height="20" fill="#0B1A2E"/></g>
+<text class="a31" x="18.0" y="81.0" fill="#9FB4CC" textLength="132.6" lengthAdjust="spacingAndGlyphs">Decrypted secret:</text>
+<text class="a32" x="18.0" y="101.0" fill="#5FD4A0" font-weight="700" textLength="312.0" lengthAdjust="spacingAndGlyphs">deploy token for the demo app: 7f3a-91c2</text>
+<rect x="0.75" y="0.75" width="533.7" height="256.5" rx="9.25" fill="none" stroke="#5A6B80" stroke-width="1.5"/>
+<rect x="559.2" width="535.2" height="258.0" rx="10" fill="#0B1A2E"/>
+<path d="M559.2 10a10 10 0 0 1 10-10h515.2a10 10 0 0 1 10 10v22H559.2z" fill="#13263F"/>
+<circle cx="579.2" cy="16" r="6" fill="#5A6B80"/>
+<circle cx="599.2" cy="16" r="6" fill="#5A6B80"/>
+<circle cx="619.2" cy="16" r="6" fill="#5A6B80"/>
+<text class="ui" x="826.8" y="20" fill="#9FB4CC" font-size="12" text-anchor="middle">Bob · sender</text>
+<g class="a7"><text class="" x="577.2" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
+<text class="" x="592.8" y="61.0" fill="#E6EEF6" textLength="210.6" lengthAdjust="spacingAndGlyphs">cred-share send -save alice</text>
+<rect class="a8" x="592.8" y="48.0" width="218.4" height="20" fill="#0B1A2E"/></g>
+<text class="a9" x="577.2" y="81.0" fill="#9FB4CC" textLength="312.0" lengthAdjust="spacingAndGlyphs">Receiver&#39;s public key, or a saved name: </text>
+<text class="a10" x="889.2" y="81.0" fill="#E6EEF6" textLength="187.2" lengthAdjust="spacingAndGlyphs">age1amtgq98kn0rgv6cey6c0</text>
+<text class="a11" x="577.2" y="101.0" fill="#E6EEF6" textLength="296.4" lengthAdjust="spacingAndGlyphs">yk222ku47elfjtuzlrxhy2rux9gukueqerauj3</text>
+<text class="a12" x="577.2" y="121.0" fill="#9FB4CC" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: 4114-280b-0225-a29c  (confirm it with</text>
+<text class="a13" x="577.2" y="141.0" fill="#9FB4CC" textLength="288.6" lengthAdjust="spacingAndGlyphs">  the receiver by phone or in person)</text>
+<text class="a14" x="577.2" y="161.0" fill="#9FB4CC" textLength="179.4" lengthAdjust="spacingAndGlyphs">Secret (input hidden): </text>
+<text class="a15" x="577.2" y="181.0" fill="#5FD4A0" font-weight="700" textLength="405.6" lengthAdjust="spacingAndGlyphs">Saved as alice. Next time: cred-share send -to alice</text>
+<text class="a16" x="577.2" y="201.0" fill="#9FB4CC" textLength="265.2" lengthAdjust="spacingAndGlyphs">Send this message to the receiver:</text>
+<text class="a17" x="577.2" y="221.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSBlbko2OCt…</text>
+<g class="a23"><text class="" x="577.2" y="61.0" fill="#5FD4A0" font-weight="700" textLength="7.8" lengthAdjust="spacingAndGlyphs">$</text>
+<text class="" x="592.8" y="61.0" fill="#E6EEF6" textLength="195.0" lengthAdjust="spacingAndGlyphs">cred-share send -to alice</text>
+<rect class="a24" x="592.8" y="48.0" width="202.8" height="20" fill="#0B1A2E"/></g>
+<text class="a25" x="577.2" y="81.0" fill="#5FD4A0" font-weight="700" textLength="491.4" lengthAdjust="spacingAndGlyphs">Receiver key fingerprint: 4114-280b-0225-a29c  (saved as alice)</text>
+<text class="a26" x="577.2" y="101.0" fill="#9FB4CC" textLength="179.4" lengthAdjust="spacingAndGlyphs">Secret (input hidden): </text>
+<text class="a27" x="577.2" y="121.0" fill="#9FB4CC" textLength="265.2" lengthAdjust="spacingAndGlyphs">Send this message to the receiver:</text>
+<text class="a28" x="577.2" y="141.0" fill="#E6EEF6" textLength="452.4" lengthAdjust="spacingAndGlyphs">cs1.YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0-IFgyNTUxOSAydHZMZHg…</text>
+<rect x="559.95" y="0.75" width="533.7" height="256.5" rx="9.25" fill="none" stroke="#5A6B80" stroke-width="1.5"/>
+</g>
+</svg>
