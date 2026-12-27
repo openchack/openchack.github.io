@@ -21,30 +21,14 @@ brand:
 
 **A safer way to share a secret over chat or email.** It's not a secrets manager or a vault. But when someone needs a password, an API token or a `.env` file and the only channel you share is Slack or email, it beats pasting the secret straight in: the chat only ever holds a public key and an encrypted message. There is no server and no account.
 
-{{< diagram src="diagrams/cred-share-exchange.svg" caption="Anyone reading the chat sees only a public key and an encrypted message. Neither one lets them read the secret." >}}
-```text
-receiver                                  sender
-────────                                  ──────
-cred-share receive
-  → prints  age1qz…  (public key)  ─────▶
-                                          cred-share send
-                                            paste the key, type the secret
-                                   ◀─────   → prints  cs1.YWdl…  (message)
-paste the message
-  → secret printed, or file saved
-```
-{{< /diagram >}}
+Alice asks Bob for a password. The first time, she sends him her public key and he saves it. The next day only the encrypted message crosses the chat.
+
+![A chat: Alice asks Bob for the staging DB password and Bob asks her to run cred-share receive. Alice posts her public key; Bob runs cred-share send -save alice and posts the encrypted message, which Alice decrypts in her terminal. The next day Bob runs cred-share send -to alice, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
 
 - **Text or files, any size:** typed secrets are hidden as you type, and `-file` sends a file. Received files are readable only by you and never overwrite anything.
 - **Built on [age](https://age-encryption.org):** X25519 and ChaCha20-Poly1305. The secret, its type and the file name are encrypted and authenticated together, so a damaged or altered message is rejected.
 - **A fingerprint to compare:** both sides see a short fingerprint of the receiver's key. Check it on a call or in person, and a key swapped in the chat is caught.
 - **Saved contacts:** `-save alice` keeps the receiver's key, so next time `cred-share send -to alice` is enough and they don't send their key again. A saved name never switches to a different key.
-
-## See it in action
-
-Alice asks Bob for a password. The first time, she sends him her public key and he saves it. The next day only the encrypted message crosses the chat.
-
-![A chat: Alice asks Bob for the staging DB password and Bob asks her to run cred-share receive. Alice posts her public key; Bob runs cred-share send -save alice and posts the encrypted message, which Alice decrypts in her terminal. The next day Bob runs cred-share send -to alice, and only the encrypted message crosses the chat.](/images/cred-share-demo.svg)
 
 ## Install
 
