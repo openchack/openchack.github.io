@@ -25,6 +25,20 @@ Downloads (the masters, in [`brand/`](https://github.com/openchack/openchack.git
 - [Favicon (SVG)](/brand/openchack-favicon.svg) · [PNG, 64px](/brand/openchack-favicon.png)
 - [Colour tokens (JSON)](/brand/tokens.json) for every brand, in the [W3C Design Tokens](https://www.designtokens.org/) format
 
+### Logo with name: openchack
+
+{{< diagram src="diagrams/logo-with-name-openchack.svg" caption="The openchack logo with its name, measured by the [logo-with-name rules](#logo-with-name)." >}}
+```text
+[sack, height H] <0.15 H> openchack
+- "open" in the text colour, "chack" in Jute
+- name font size H ÷ 1.4; the sack's centre on the middle of the lowercase letters
+- 0.5 H clear on every side
+```
+{{< /diagram >}}
+
+- The name is set in the system font, bold: "open" in the text colour, "chack" in Jute.
+- It links to [openchack.com](https://openchack.com/), as the top bar here and "by openchack" on project sites do.
+
 ## xscan
 
 {{< figure src="https://xscan.openchack.com/images/xscan-avatar.png" alt="The xscan mark on Ink" width="120" >}}
@@ -42,6 +56,21 @@ Downloads (the masters, in [xscan's `docs/images/`](https://github.com/openchack
 - [Favicon (SVG)](https://xscan.openchack.com/images/xscan-favicon.svg)
 - [Social card (PNG, 1200×630)](https://xscan.openchack.com/images/xscan-social-card.png)
 
+### Logo with name: xscan
+
+{{< diagram src="diagrams/logo-with-name-xscan.svg" caption="The xscan logo with its drawn name, measured by the [logo-with-name rules](#logo-with-name)." >}}
+```text
+[mark, height H] <0.15 H> xscan (drawn)
+- lowercase letters 0.4 H tall, centred on the mark
+- frame and name Ink on light, Mist on dark
+- 0.5 H clear on every side
+```
+{{< /diagram >}}
+
+- The name is drawn, not typed. Use the [logo files](https://xscan.openchack.com/images/xscan-logo.svg), which already have these measurements, instead of setting "xscan" next to the mark in a font.
+- Frame and name are Ink on light backgrounds and Mist on dark. The X stays Teal and Yellow.
+- It links to [xscan.openchack.com](https://xscan.openchack.com/).
+
 ## cred-share
 
 {{< figure src="/brand/cred-share/cred-share-avatar.png" alt="The cred-share mark on Ink" width="120" >}}
@@ -57,30 +86,20 @@ Downloads:
 - [Avatar, the mark on Ink (SVG)](/brand/cred-share/cred-share-avatar.svg) · [PNG, 512px](/brand/cred-share/cred-share-avatar.png)
 - [Favicon (SVG, follows the browser's light or dark mode)](/brand/cred-share/cred-share-favicon.svg) · [PNG, 64px](/brand/cred-share/cred-share-favicon.png)
 
-## Logo with name
+### Logo with name: cred-share
 
-Wherever a mark stands next to its name (the sites' top bars, "by openchack", project page titles, logo files, social cards), they follow the same measurements. **H** is the height of the mark's box.
-
-{{< diagram src="diagrams/logo-with-name.svg" caption="The openchack logo with its name, measured. xscan and cred-share use the same measurements." >}}
+{{< diagram src="diagrams/logo-with-name-cred-share.svg" caption="The cred-share logo with its name, measured by the [logo-with-name rules](#logo-with-name)." >}}
 ```text
-[mark, height H] <0.15 H> openchack
-- name font size: H ÷ 1.4 (lowercase letters about 0.4 H tall)
-- the mark's centre is on the middle of the lowercase letters
+[bubble, height H] <0.15 H> cred-share
+- name in the text colour, system font, bold; no accent
+- name font size H ÷ 1.4; the centre of the bubble's box, tail included, on the middle of the lowercase letters
 - 0.5 H clear on every side
 ```
 {{< /diagram >}}
 
-- **Order:** mark first, then the name, on one line. Never the name first, and never stacked.
-- **Size:** the name's font size is H ÷ 1.4, so its lowercase letters are about 0.4 H tall. A drawn name, such as xscan's, has lowercase letters 0.4 H tall.
-- **Gap:** 0.15 H between the mark's box and the first letter, at every size. In CSS, `calc(var(--logo-height) * 0.15)`.
-- **Vertical alignment:** the mark's centre lines up with the middle of the name's lowercase letters, halfway between baseline and x-height. It doesn't line up with the middle of the text box, which sits higher. In CSS, trim the name to its letters with `text-box: trim-both ex alphabetic` and centre both with `align-items: center`.
-- **Clear space:** keep 0.5 H free on every side. No other text or edge comes closer.
-- **Smallest size:** H at least 16 px on screen. Below that, use the mark alone, as favicons do.
-- **The name's colours:** as each brand's section says. For example, openchack has "open" in the text colour and "chack" in the accent.
-- **Links:** the logo with its name links to that project's home page: [openchack.com](https://openchack.com/) for openchack, [xscan.openchack.com](https://xscan.openchack.com/) for xscan, and [openchack.com/projects/cred-share](/projects/cred-share/) for cred-share. "by openchack" links to openchack.com. The one exception is on the home page itself, where the logo and name don't link to the page you're already on.
-- **Don't** stretch, rotate or outline the mark or name, add shadows or gradients, recolour them outside the tokens, change the gap, or put the name in another typeface than the system font, or than its drawing.
-
-The docs theme applies these rules to the top bar and "by openchack", and this site applies them to project page titles. Check anything new against them, in light and dark.
+- The name is set in the system font, bold, in the text colour, since cred-share has no accent. Keep the hyphen.
+- H is the height of the whole bubble, tail included, so the bubble itself sits a little above the letters' middle. That's intended.
+- It links to [openchack.com/projects/cred-share](/projects/cred-share/), cred-share's home page.
 
 ## Colours
 
@@ -120,3 +139,18 @@ The docs theme applies these rules to the top bar and "by openchack", and this s
 - **A new project** reuses the neutrals, picks one accent from its own mark (with a *-deep* shade that passes 4.5:1 on White), and gets a section on this page.
 
 The sites apply all of this through the shared [docs theme](https://github.com/openchack/hugo-docs-theme).
+
+### Logo with name
+
+Wherever a mark stands next to its name, such as the sites' top bars, "by openchack", project page titles, logo files and social cards, it follows these measurements. **H** is the height of the mark's box. Each brand's section shows its own, measured.
+
+- **Order:** mark first, then the name, on one line. Never the name first, and never stacked.
+- **Size:** the name's font size is H ÷ 1.4, so its lowercase letters are about 0.4 H tall. A drawn name, such as xscan's, has lowercase letters 0.4 H tall.
+- **Gap:** 0.15 H between the mark's box and the first letter, at every size. In CSS, `calc(var(--logo-height) * 0.15)`.
+- **Vertical alignment:** the mark's centre lines up with the middle of the name's lowercase letters, halfway between baseline and x-height. It doesn't line up with the middle of the text box, which sits higher. In CSS, trim the name to its letters with `text-box: trim-both ex alphabetic` and centre both with `align-items: center`.
+- **Clear space:** keep 0.5 H free on every side. No other text or edge comes closer.
+- **Smallest size:** H at least 16 px on screen. Below that, use the mark alone, as favicons do.
+- **Links:** the logo with its name links to that project's home page, as each brand's section says. "by openchack" links to openchack.com. The one exception is on the home page itself, where the logo and name don't link to the page you're already on.
+- **Don't** stretch, rotate or outline the mark or name, add shadows or gradients, recolour them outside the tokens, change the gap, or set the name in a typeface other than the system font (or, for xscan, its drawing).
+
+The docs theme applies these rules to the top bar and "by openchack", and this site applies them to project page titles. Check anything new against them, in light and dark.
