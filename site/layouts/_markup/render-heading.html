@@ -1,0 +1,44 @@
+{{- /*
+  Headings, as hugo-book v0.14 draws them (anchor link included), except a page's
+  title (level 1) on a page with a `brand` block in its front matter: that
+  shows the project's mark, then its name in its accent colour (the text
+  colour, for a brand without an accent). The mark has a light and a dark
+  version, and the one for the current theme shows. The space between mark
+  and name is 0.15 of the mark's height, the brand spacing the docs theme
+  uses for logos. The Markdown copy of the page keeps a plain "# name".
+
+    brand:
+      markLight: https://xscan.openchack.com/images/xscan-mark.svg
+      markDark: https://xscan.openchack.com/images/xscan-mark-dark.svg
+      accent: "#0F7B6C"
+      accentDark: "#35D0BA"
+*/ -}}
+{{- $brand := .Page.Params.brand -}}
+{{- if and (eq .Level 1) $brand -}}
+{{- $light := $brand.markLight -}}
+{{- if not $light }}{{ errorf "%s: brand.markLight is required" .Page.File.Path }}{{ end -}}
+{{- $dark := $brand.markDark | default $light -}}
+{{- $style := "" -}}
+{{- with $brand.accent }}{{ $style = printf "--product-accent:%s;" . }}{{ end -}}
+{{- with $brand.accentDark }}{{ $style = printf "%s--product-accent-dark:%s;" $style . }}{{ end -}}
+<style>
+.product-title{display:flex;align-items:center;--mark-height:1.1em}
+.product-title img{display:block;height:var(--mark-height);width:auto;margin-inline-end:calc(var(--mark-height) * .15)}
+.product-title .mark-dark,html[data-theme="dark"] .product-title .mark-light{display:none}
+html[data-theme="dark"] .product-title .mark-dark{display:block}
+.product-title .name{color:var(--product-accent,inherit)}
+html[data-theme="dark"] .product-title .name{color:var(--product-accent-dark,var(--product-accent,inherit))}
+</style>
+<h1 id="{{ .Anchor }}" class="product-title"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  <img class="mark-light" src="{{ $light }}" alt="">
+  <img class="mark-dark" src="{{ $dark }}" alt="">
+  <span class="name">{{ .Text }}</span>
+</h1>
+{{- else -}}
+<h{{ .Level }} id="{{ .Anchor }}" {{- with .Attributes.class -}}class="{{ . }}"{{- end -}}>
+  {{- .Text -}}
+  {{- if default true .Attributes.anchor -}}
+  <a class="anchor" href="#{{ .Anchor }}">#</a>
+  {{- end -}}
+</h{{ .Level }}>
+{{- end -}}

@@ -2,6 +2,11 @@
 title: xscan
 description: "xscan is a security scanner for Crossplane: it finds misconfigurations in CI, rendered compositions and live clusters."
 weight: 1
+brand:
+  markLight: https://xscan.openchack.com/images/xscan-mark.svg
+  markDark: https://xscan.openchack.com/images/xscan-mark-dark.svg
+  accent: "#0F7B6C"
+  accentDark: "#35D0BA"
 ---
 
 # xscan
